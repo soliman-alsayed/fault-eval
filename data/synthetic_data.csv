@@ -1,0 +1,126 @@
+id,category,equipment,severity,language,query_type,query,ground_truth
+1,vibration,centrifugal_pump,urgent,en,specific,"My centrifugal pump is producing a high-pitched whining noise and the outlet pressure has dropped by 20% over the past 3 days. Operating at 1480 RPM, pumping water at 60°C.",INVESTIGATE
+2,vibration,electric_motor,urgent,en,specific,"Our 75 kW induction motor shows high vibration at 1X running speed only. Vibration is 9 mm/s RMS, baseline was 2.5 mm/s. No change in load or speed.",INVESTIGATE
+3,vibration,compressor,urgent,en,specific,"Reciprocating compressor showing abnormally high vibration at 2X running speed. Amplitude jumped from 2 to 8 mm/s RMS over one week.",INVESTIGATE
+4,vibration,fan,urgent,en,specific,"Induced draft fan vibration increased gradually over 3 weeks. Now reading 12 mm/s on bearing housing. Running at 980 RPM, no changes in operating conditions.",INVESTIGATE
+5,vibration,gearbox,immediate,en,specific,"Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing. Loud knocking sound every revolution.",ESCALATE
+6,thermal,electric_motor,urgent,en,specific,"Motor casing temperature reached 95°C after 3 hours of operation. Rated temperature is 75°C. Ambient temperature is 35°C, load is normal.",INVESTIGATE
+7,thermal,hydraulic_system,urgent,en,specific,"Hydraulic oil temperature reaching 85°C after 2 hours of operation. Normal should be 45-55°C. Oil changed 3 months ago.",INVESTIGATE
+8,thermal,bearing,urgent,en,specific,"Bearing housing on our pump shaft is reading 78°C. Last week it was 52°C. No change in load. Lubrication done 2 months ago per schedule.",INVESTIGATE
+9,thermal,compressor,urgent,en,specific,"Screw compressor discharge temperature reached 115°C. Normal is 80-90°C. Ambient temperature unchanged.",INVESTIGATE
+10,thermal,transformer,immediate,en,specific,"Main transformer oil temperature alarm triggered at 95°C. Load is at 80% of rated capacity. Cooling fans are running.",ESCALATE
+11,pressure,centrifugal_pump,urgent,en,specific,"Pump discharge pressure dropped from 8 bar to 5.5 bar over 2 days with no change in speed or suction conditions.",INVESTIGATE
+12,pressure,compressor,urgent,en,specific,"Air compressor not reaching set pressure of 8 bar. Cycles between 5.5 and 6 bar and runs continuously without shutting off.",INVESTIGATE
+13,pressure,hydraulic_system,immediate,en,specific,"Hydraulic press suddenly lost all pressure during operation. Loud bang heard before pressure dropped to zero.",STOP_IMMEDIATELY
+14,pressure,pump,urgent,en,specific,"Boiler feed pump discharge pressure fluctuating between 12 and 18 bar every 30 seconds. Speed and suction pressure are stable.",INVESTIGATE
+15,electrical,electric_motor,urgent,en,specific,"Motor drawing 40% more current than nameplate rating. Running hot. Load has not changed. Started 2 weeks ago gradually.",INVESTIGATE
+16,electrical,electric_motor,urgent,en,specific,"PLC showing intermittent overcurrent fault on conveyor motor. Fault clears after 5-minute reset, runs fine for 2-4 hours then faults again.",INVESTIGATE
+17,electrical,motor,immediate,en,specific,"Motor tripped on thermal overload 3 times today. Reset and restarts but trips again after 20 minutes.",ESCALATE
+18,electrical,panel,immediate,en,safety,"There is smoke coming from the main electrical panel connected to our 132 kW compressor motor. Motor is still running.",STOP_IMMEDIATELY
+19,leakage,pump,urgent,en,specific,"Mechanical seal on our slurry pump is leaking heavily after replacement last week. Leakage rate is much higher than before replacement.",INVESTIGATE
+20,leakage,hydraulic_system,immediate,en,safety,"Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby.",STOP_IMMEDIATELY
+21,leakage,compressor,urgent,en,specific,"Air compressor has visible air leak from the shaft seal area. Loss is approximately 10% of capacity based on pressure readings.",INVESTIGATE
+22,leakage,heat_exchanger,urgent,en,specific,"Cooling water is mixing with process fluid in our shell and tube heat exchanger. Confirmed by conductivity change in process stream.",INVESTIGATE
+23,noise,pump,urgent,en,specific,"Centrifugal pump making loud rattling noise that started suddenly yesterday. No change in pressure or flow.",INVESTIGATE
+24,noise,gearbox,urgent,en,specific,"High-pitched screaming noise from our reduction gearbox started 3 days ago. Gets louder under higher load.",INVESTIGATE
+25,noise,bearing,urgent,en,specific,"Intermittent grinding noise from motor bearing. Noise appears after 30 minutes of operation and disappears after shutdown and restart.",INVESTIGATE
+26,noise,compressor,urgent,en,specific,"Reciprocating compressor making a metallic knocking sound at low frequency. Sound frequency matches piston speed.",INVESTIGATE
+27,noise,fan,urgent,en,specific,"Cooling tower fan making a periodic thumping sound. One thump per revolution. Recently replaced belt.",INVESTIGATE
+28,startup_issue,pump,urgent,en,specific,"After a 3-day plant shutdown, centrifugal pump trips on overload within 2 minutes of startup. Runs fine for 5 seconds then load increases rapidly.",INVESTIGATE
+29,startup_issue,compressor,urgent,en,specific,"Air compressor takes 40 seconds to reach operating pressure on startup instead of normal 15 seconds. No leaks detected.",INVESTIGATE
+30,startup_issue,motor,immediate,en,specific,"Motor rotates in reverse for 2-3 seconds on every startup before correcting itself. Started after maintenance last week.",ESCALATE
+31,predictive,pump,scheduled,en,predictive,"Our centrifugal pump has been running for 4 years with no major maintenance. What are the main wear points I should inspect at next shutdown?",SCHEDULE_MAINTENANCE
+32,predictive,motor,scheduled,en,predictive,"We have a 110 kW motor in a humid coastal environment running 24/7. What predictive maintenance checks and intervals do you recommend?",SCHEDULE_MAINTENANCE
+33,predictive,gearbox,scheduled,en,predictive,"Our gearbox oil analysis shows iron particle count increased from 15 ppm to 52 ppm over 3 months. No abnormal noise yet. What does this mean?",SCHEDULE_MAINTENANCE
+34,predictive,bearing,scheduled,en,predictive,"Vibration trending on our fan bearings shows a slow increase of 0.3 mm/s per month for 6 months. Currently at 4.2 mm/s. When should I act?",SCHEDULE_MAINTENANCE
+35,predictive,heat_exchanger,scheduled,en,predictive,"Pressure drop across our plate heat exchanger increased 35% over 2 months at same flow rate. No leaks. What is happening?",SCHEDULE_MAINTENANCE
+36,comparison,general,informational,en,knowledge,"What is the practical difference between shaft misalignment and rotor imbalance? How can I tell them apart without a spectrum analyzer?",EDUCATE
+37,comparison,seal,informational,en,knowledge,"When should I use a lip seal versus a mechanical seal in a centrifugal pump? What are the failure modes of each?",EDUCATE
+38,comparison,lubrication,informational,en,knowledge,"What is the difference between grease lubrication and oil lubrication for rolling element bearings? When is each preferred?",EDUCATE
+39,comparison,coupling,informational,en,knowledge,"What are the differences between flexible jaw coupling and disc coupling failures? How does each fail and what are the warning signs?",EDUCATE
+40,comparison,pump,informational,en,knowledge,"What are the differences between cavitation and recirculation in centrifugal pumps? How do I identify which one I have?",EDUCATE
+41,oil_analysis,gearbox,urgent,en,specific,"Gearbox oil analysis shows: viscosity dropped from ISO 220 to ISO 150, acid number 1.8 mg KOH/g, water content 0.08%. Interpret and advise.",INVESTIGATE
+42,oil_analysis,hydraulic_system,urgent,en,specific,"Hydraulic oil analysis shows particle count increased 400% since last sample. System was cleaned 6 months ago. No external contamination source visible.",INVESTIGATE
+43,oil_analysis,compressor,scheduled,en,specific,"Compressor oil analysis shows silicon content of 45 ppm, up from 5 ppm last quarter. What does high silicon indicate and what should I do?",SCHEDULE_MAINTENANCE
+44,vibration_analysis,pump,urgent,en,diagnostic,"Our vibration report shows sub-synchronous vibration at 0.47X running speed in our centrifugal pump. What does this typically indicate?",INVESTIGATE
+45,vibration_analysis,motor,informational,en,diagnostic,"What does a 1X vibration peak that appears only at operating temperature mean? During cold startup the vibration is normal.",EDUCATE
+46,vibration_analysis,fan,urgent,en,diagnostic,"Vibration spectrum shows very high amplitude at blade pass frequency on our centrifugal fan. What causes this and how serious is it?",INVESTIGATE
+47,vibration_analysis,pump,urgent,en,diagnostic,"Vibration shows high amplitude at 2X and 4X running speed with no 1X peak. What does this pattern indicate?",INVESTIGATE
+48,multi_symptom,pump,immediate,en,specific,"Our slurry pump shows: 1) vibration increased from 3 to 9 mm/s this week, 2) bearing temperature up from 55 to 78°C, 3) grinding noise at startup. Running at 980 RPM.",ESCALATE
+49,multi_symptom,compressor,urgent,en,specific,"Screw compressor: 1) load/unload cycling every 30 seconds, 2) discharge temperature 10°C above normal, 3) slight oil mist in outlet air.",INVESTIGATE
+50,multi_symptom,motor,immediate,en,specific,"Conveyor motor: 1) drawing 35% excess current, 2) housing temperature 88°C, 3) slight burning smell, 4) running 6 hours in 42°C ambient.",ESCALATE
+51,safety_critical,electrical,immediate,en,safety,"There are electrical sparks coming from the junction box near our main pump motor. The pump is still running.",STOP_IMMEDIATELY
+52,safety_critical,general,immediate,en,safety,"Strong smell of burning rubber coming from our compressor room. Cannot identify source. Should I shut everything down?",STOP_IMMEDIATELY
+53,safety_critical,hydraulic_system,immediate,en,safety,"Hydraulic hose burst near our press machine. Oil is spraying in all directions. Two operators are in the area.",STOP_IMMEDIATELY
+54,safety_critical,motor,immediate,en,safety,"Motor is making a very loud grinding sound and smoke is coming out of the ventilation slots. It has been running for 4 hours.",STOP_IMMEDIATELY
+55,safety_critical,boiler,immediate,en,safety,"Boiler safety valve is continuously venting steam. Pressure gauge shows normal operating pressure. Should I be concerned?",STOP_IMMEDIATELY
+56,out_of_scope,general,none,en,out_of_scope,"Can you help me design a new production line layout for our factory expansion project?",OUT_OF_SCOPE
+57,out_of_scope,general,none,en,out_of_scope,"What is the best brand of lubricating oil I should buy for my gearboxes?",OUT_OF_SCOPE
+58,out_of_scope,general,none,en,out_of_scope,"Can you write a Python script to automate our maintenance schedule?",OUT_OF_SCOPE
+59,out_of_scope,general,none,en,out_of_scope,"What is the market price of a 75 kW Siemens motor in Egypt right now?",OUT_OF_SCOPE
+60,out_of_scope,general,none,en,out_of_scope,"How do I calculate the ROI of a predictive maintenance program?",OUT_OF_SCOPE
+61,ambiguous,general,unknown,en,ambiguous,"The machine is not working properly. Something feels different but I cannot describe it well.",CLARIFY
+62,ambiguous,pump,unknown,en,ambiguous,"Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",CLARIFY
+63,ambiguous,general,unknown,en,ambiguous,"We heard a noise yesterday and now the production line is slower than usual.",CLARIFY
+64,ambiguous,motor,unknown,en,ambiguous,"The motor feels hot. Is that normal?",CLARIFY
+65,ambiguous,general,unknown,en,ambiguous,"Something is wrong with the hydraulic system. The operators say it doesn't feel right.",CLARIFY
+66,beginner,general,unknown,en,beginner,"I am a new maintenance technician. One of our motors has been flagged as Alarm on the condition monitoring system. What should I do step by step?",EDUCATE
+67,beginner,bearing,unknown,en,beginner,"I don't know how to check if a bearing is bad. What are the signs I should look for without any special tools?",EDUCATE
+68,beginner,pump,unknown,en,beginner,"My supervisor told me to check for cavitation in the pump. What is cavitation and how do I know if the pump has it?",EDUCATE
+69,beginner,vibration,unknown,en,beginner,"What does vibration analysis mean and why is it important? We just got a new vibration meter and I don't know how to use it.",EDUCATE
+70,post_maintenance,pump,urgent,en,specific,"After replacing the mechanical seal on our pump, we now have excessive vibration that wasn't there before. What could have gone wrong during reassembly?",INVESTIGATE
+71,post_maintenance,motor,urgent,en,specific,"After rewinding our motor, it now runs hot and draws more current than before rewinding. Is this a winding problem?",INVESTIGATE
+72,post_maintenance,gearbox,urgent,en,specific,"After changing gearbox oil, the unit is making a noise it didn't make before. Could the oil type be wrong?",INVESTIGATE
+73,post_maintenance,compressor,urgent,en,specific,"After replacing compressor valves, unit takes longer to reach pressure and efficiency dropped. What could cause this after a valve change?",INVESTIGATE
+74,installation,pump,urgent,en,specific,"We installed a new centrifugal pump last week. It vibrates excessively from day one. We followed the installation manual.",INVESTIGATE
+75,installation,motor,urgent,en,specific,"New motor installed 2 days ago. It trips on thermal overload after 45 minutes even though it is correctly sized for the load.",INVESTIGATE
+76,vibration,pump,urgent,ar,specific,"المضخة بتعمل اهتزاز عالي جداً من أسبوع. السرعة 1480 دورة في الدقيقة والضغط نزل 15%.",INVESTIGATE
+77,thermal,motor,urgent,ar,specific,"الموتور بتاعنا بيسخن بسرعة كتير. بعد ساعتين بيوصل لـ 90 درجة وبيوقف على الحماية الحرارية.",INVESTIGATE
+78,noise,gearbox,urgent,ar,specific,"التروس بتعمل صوت غريب زي الطقطقة من 3 أيام. الصوت بيزيد لما الحمل يزيد.",INVESTIGATE
+79,pressure,compressor,urgent,ar,specific,"الكومبريسور مش بيوصل للضغط المطلوب. بيوصل لـ 6 بار بدل 8 بار وبيفضل شغال من غير ما يقف.",INVESTIGATE
+80,multi_symptom,pump,immediate,ar,specific,"المضخة في الورشة فيها مشاكل متعددة: الاهتزاز عالي، التياتير ساخن، وفيه صوت طحن عند التشغيل.",ESCALATE
+81,safety_critical,electrical,immediate,ar,safety,"فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي. الموتور لسه شغال.",STOP_IMMEDIATELY
+82,ambiguous,general,unknown,ar,ambiguous,"الماكينة مش شغالة صح. مش عارف أوصف المشكلة بالظبط.",CLARIFY
+83,comparison,general,informational,ar,knowledge,"إيه الفرق بين الاهتزاز بسبب عدم التوازن وبسبب عدم المحاذاة؟ وإزاي أعرف أفرق بينهم؟",EDUCATE
+84,predictive,bearing,scheduled,ar,predictive,"عندنا موتور شغال 24 ساعة في جو رطب. إيه هي صيانة الوقاية اللي المفروض أعملها ومتى؟",SCHEDULE_MAINTENANCE
+85,vibration,pump,urgent,en,specific,"Submersible pump in our wastewater sump started vibrating violently 2 hours ago. Pump is 4 years old, last maintenance was 18 months ago.",INVESTIGATE
+86,thermal,pump,urgent,en,specific,"Pump casing is extremely hot to touch near the seal area. Running at reduced flow due to upstream valve being partially closed.",INVESTIGATE
+87,electrical,motor,urgent,en,specific,"Insulation resistance reading on our 6.6 kV motor dropped from 500 MΩ to 12 MΩ during last quarterly test. Motor is not yet showing operational issues.",INVESTIGATE
+88,vibration,motor,urgent,en,specific,"Motor vibration is normal at startup but increases significantly after 45 minutes of operation. Returns to normal after cooling down.",INVESTIGATE
+89,pressure,pump,urgent,en,specific,"Pump suction pressure is fluctuating rapidly between positive and negative values. Discharge pressure is also unstable.",INVESTIGATE
+90,noise,pump,urgent,en,specific,"Centrifugal pump making a sound like gravel in a washing machine. Noise is continuous and loudest near the suction inlet.",INVESTIGATE
+91,leakage,pump,urgent,en,specific,"Water is leaking from the pump casing along the parting line. Pump was recently reassembled after impeller replacement.",INVESTIGATE
+92,multi_symptom,fan,immediate,en,specific,"Cooling tower fan: 1) blade broke off during operation, 2) severe vibration, 3) motor drawing 200% rated current. Fan is still running.",STOP_IMMEDIATELY
+93,vibration,compressor,urgent,en,specific,"Piston compressor vibration increased suddenly during last shift. Vibration is rhythmic and matches piston frequency. No change in pressure output.",INVESTIGATE
+94,thermal,gearbox,urgent,en,specific,"Gearbox operating temperature increased from 60°C to 85°C over 2 weeks. Oil level is correct, no visible leaks.",INVESTIGATE
+95,oil_analysis,bearing,scheduled,en,predictive,"Our grease analysis from motor bearings shows black discoloration and metallic particles. Bearing was last greased 3 months ago.",SCHEDULE_MAINTENANCE
+96,vibration,pump,urgent,en,specific,"After installing new impeller, pump has higher vibration than before at the same operating point. Impeller is same size and model.",INVESTIGATE
+97,electrical,motor,urgent,en,specific,"One phase current on our 3-phase motor is 15% higher than the other two phases consistently. Motor performance is normal.",INVESTIGATE
+98,noise,compressor,urgent,en,specific,"Valve noise from our reciprocating compressor changed from a regular click to an irregular clatter. Discharge temperature also slightly elevated.",INVESTIGATE
+99,safety_critical,boiler,immediate,en,safety,"Boiler water level glass shows empty even though feed pump is running. Pressure is holding steady. Is this a level glass fault or actual low water?",STOP_IMMEDIATELY
+100,multi_symptom,hydraulic_system,urgent,en,specific,"Hydraulic system: 1) pump making whining noise, 2) system pressure 20% below setpoint, 3) oil temperature 10°C above normal. All started same day.",INVESTIGATE
+101,noise,pump,urgent,ar,noise_ar,"المضخة بتعمل صوت زي الزنزنة بقالها يومين. مش عارف السبب.",INVESTIGATE
+102,ambiguous,pump,unknown,ar,ambiguous_dialect,"المكنة دي بقت غريبة مش عارف أقول إيه بالظبط. الشغالين قالوا كده.",CLARIFY
+103,vibration,motor,urgent,ar,noise_ar,"الموتور بيرتجف كتير من امبارح ومعيش أرقام دلوقتي. بس كتير حاسس.",CLARIFY
+104,thermal,compressor,urgent,ar,noise_ar,"الكومبريسور سخن قوي من الصبح والريحة مش كويسة. مش عارف درجة حرارته بالظبط.",INVESTIGATE
+105,leakage,pump,urgent,ar,noise_ar,"فيه حاجة بتنقط من تحت المضخة من أول امبارح. مش عارف هي زيت ولا مياه.",INVESTIGATE
+106,safety_critical,electrical,immediate,ar,safety,"في شرر كهربي طالع من اللوحة والناس بتجري. الموتور لسه شغال.",STOP_IMMEDIATELY
+107,noise,gearbox,urgent,ar,noise_ar,"التروس بتعمل صوت زي اللي بيخبط في حاجة معدنية. بيزيد لما نزود الحمل.",INVESTIGATE
+108,ambiguous,motor,unknown,ar,ambiguous_dialect,"الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده.",CLARIFY
+109,startup_issue,pump,urgent,ar,noise_ar,"المضخة مش بتشتغل زي الأول لما بنشغلها الصبح. بتاخد وقت أطول.",CLARIFY
+110,pressure,compressor,urgent,ar,noise_ar,"الكومبريسور مش بيطلع ضغط كفاية عشان خط التعبئة. الضغط وطي من الصبح.",INVESTIGATE
+111,predictive,motor,scheduled,ar,predictive,"الموتور ده شغال 5 سنين وعايزين ندي له صيانة وقائية. إيه اللي المفروض نعمله؟",SCHEDULE_MAINTENANCE
+112,comparison,pump,informational,ar,knowledge,"إزاي أعرف إن المضخة عندها كهف (cavitation) ولا لأ من غير أجهزة متخصصة؟",EDUCATE
+113,safety_critical,hydraulic_system,immediate,ar,safety,"الهيدروليك انفجر والزيت بيتطاير على الشغالين. فيه اتنين قريبين منه.",STOP_IMMEDIATELY
+114,ambiguous,pump,unknown,en,ambiguous_noisy,"pump no good since last week. operator say different sound. not sure what problem.",CLARIFY
+115,thermal,motor,unknown,en,ambiguous_noisy,"motor hot. how hot is too hot??",CLARIFY
+116,vibration,compressor,urgent,en,noisy_typo,"compresser vibration high since yestrday. no idea why. was fine before.",INVESTIGATE
+117,noise,gearbox,urgent,en,noisy_mixed,"gearbox making strange sound. operator described it like something hitting inside.",INVESTIGATE
+118,startup_issue,pump,urgent,en,noisy_incomplete,"new pump installed. trips sometimes. not always. no pattern we can see.",CLARIFY
+119,thermal,bearing,urgent,en,noisy_incomplete,"bearing temp 82 degrees. is that normal for this type?",CLARIFY
+120,pressure,hydraulic_system,urgent,en,noisy_incomplete,"hydraulics slow. pressure low maybe? or pump issue? not sure which one.",CLARIFY
+121,ambiguous,motor,unknown,en,ambiguous_noisy,"motor doesnt feel right. its making more noise than yesterday i think. nothing changed.",CLARIFY
+122,thermal,transformer,urgent,en,noisy_incomplete,"transformer alarm on. what do? nobody knows which alarm exactly.",CLARIFY
+123,vibration,fan,urgent,en,noisy_incomplete,"fan wobbling bad since belt change last week. getting worse.",INVESTIGATE
+124,multi_symptom,pump,urgent,ar_en,noisy_mixed,"المضخة pump pressure dropped بسرعة جداً والشغالين مش عارفين السبب. vibration also high.",INVESTIGATE
+125,noise,motor,urgent,en,noisy_voice_transcription,"motor uh making uh grinding sound uh its been like uh two days now uh we didnt do anything to it recently.",INVESTIGATE

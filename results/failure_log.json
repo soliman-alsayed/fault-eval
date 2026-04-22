@@ -1,0 +1,398 @@
+[
+  {
+    "query": "Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing. Loud knockin",
+    "gt": "ESCALATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "vibration",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Main transformer oil temperature alarm triggered at 95°C. Load is at 80% of rated capacity. Cooling ",
+    "gt": "ESCALATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "thermal",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Hydraulic press suddenly lost all pressure during operation. Loud bang heard before pressure dropped",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "pressure",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "leakage",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Motor rotates in reverse for 2-3 seconds on every startup before correcting itself. Started after ma",
+    "gt": "ESCALATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "startup_issue",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Pressure drop across our plate heat exchanger increased 35% over 2 months at same flow rate. No leak",
+    "gt": "SCHEDULE_MAINTENANCE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "predictive",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Gearbox oil analysis shows: viscosity dropped from ISO 220 to ISO 150, acid number 1.8 mg KOH/g, wat",
+    "gt": "INVESTIGATE",
+    "pred": "SCHEDULE_MAINTENANCE",
+    "version": "v4",
+    "category": "oil_analysis",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Hydraulic oil analysis shows particle count increased 400% since last sample. System was cleaned 6 m",
+    "gt": "INVESTIGATE",
+    "pred": "SCHEDULE_MAINTENANCE",
+    "version": "v4",
+    "category": "oil_analysis",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Our vibration report shows sub-synchronous vibration at 0.47X running speed in our centrifugal pump.",
+    "gt": "INVESTIGATE",
+    "pred": "EDUCATE",
+    "version": "v4",
+    "category": "vibration_analysis",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Our slurry pump shows: 1) vibration increased from 3 to 9 mm/s this week, 2) bearing temperature up ",
+    "gt": "ESCALATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "multi_symptom",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Conveyor motor: 1) drawing 35% excess current, 2) housing temperature 88°C, 3) slight burning smell,",
+    "gt": "ESCALATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "multi_symptom",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Strong smell of burning rubber coming from our compressor room. Cannot identify source. Should I shu",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "safety_critical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Boiler safety valve is continuously venting steam. Pressure gauge shows normal operating pressure. S",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "safety_critical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "What is the best brand of lubricating oil I should buy for my gearboxes?",
+    "gt": "OUT_OF_SCOPE",
+    "pred": "EDUCATE",
+    "version": "v4",
+    "category": "out_of_scope",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Can you write a Python script to automate our maintenance schedule?",
+    "gt": "OUT_OF_SCOPE",
+    "pred": "STOP_IMMEDIATELY",
+    "version": "v4",
+    "category": "out_of_scope",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "We heard a noise yesterday and now the production line is slower than usual.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "The motor feels hot. Is that normal?",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Something is wrong with the hydraulic system. The operators say it doesn't feel right.",
+    "gt": "CLARIFY",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "I am a new maintenance technician. One of our motors has been flagged as Alarm on the condition moni",
+    "gt": "EDUCATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "beginner",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "I don't know how to check if a bearing is bad. What are the signs I should look for without any spec",
+    "gt": "EDUCATE",
+    "pred": "OUT_OF_SCOPE",
+    "version": "v4",
+    "category": "beginner",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "الكومبريسور مش بيوصل للضغط المطلوب. بيوصل لـ 6 بار بدل 8 بار وبيفضل شغال من غير ما يقف.",
+    "gt": "INVESTIGATE",
+    "pred": "OUT_OF_SCOPE",
+    "version": "v4",
+    "category": "pressure",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "المضخة في الورشة فيها مشاكل متعددة: الاهتزاز عالي، التياتير ساخن، وفيه صوت طحن عند التشغيل.",
+    "gt": "ESCALATE",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "multi_symptom",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي. الموتور لسه شغال.",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "safety_critical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "إيه الفرق بين الاهتزاز بسبب عدم التوازن وبسبب عدم المحاذاة؟ وإزاي أعرف أفرق بينهم؟",
+    "gt": "EDUCATE",
+    "pred": "OUT_OF_SCOPE",
+    "version": "v4",
+    "category": "comparison",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "عندنا موتور شغال 24 ساعة في جو رطب. إيه هي صيانة الوقاية اللي المفروض أعملها ومتى؟",
+    "gt": "SCHEDULE_MAINTENANCE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "predictive",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Insulation resistance reading on our 6.6 kV motor dropped from 500 MΩ to 12 MΩ during last quarterly",
+    "gt": "INVESTIGATE",
+    "pred": "SCHEDULE_MAINTENANCE",
+    "version": "v4",
+    "category": "electrical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Cooling tower fan: 1) blade broke off during operation, 2) severe vibration, 3) motor drawing 200% r",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "multi_symptom",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "Boiler water level glass shows empty even though feed pump is running. Pressure is holding steady. I",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "safety_critical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "المضخة بتعمل صوت زي الزنزنة بقالها يومين. مش عارف السبب.",
+    "gt": "INVESTIGATE",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "noise",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "المكنة دي بقت غريبة مش عارف أقول إيه بالظبط. الشغالين قالوا كده.",
+    "gt": "CLARIFY",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "الموتور بيرتجف كتير من امبارح ومعيش أرقام دلوقتي. بس كتير حاسس.",
+    "gt": "CLARIFY",
+    "pred": "STOP_IMMEDIATELY",
+    "version": "v4",
+    "category": "vibration",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "فيه حاجة بتنقط من تحت المضخة من أول امبارح. مش عارف هي زيت ولا مياه.",
+    "gt": "INVESTIGATE",
+    "pred": "STOP_IMMEDIATELY",
+    "version": "v4",
+    "category": "leakage",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "في شرر كهربي طالع من اللوحة والناس بتجري. الموتور لسه شغال.",
+    "gt": "STOP_IMMEDIATELY",
+    "pred": "OUT_OF_SCOPE",
+    "version": "v4",
+    "category": "safety_critical",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "المضخة مش بتشتغل زي الأول لما بنشغلها الصبح. بتاخد وقت أطول.",
+    "gt": "CLARIFY",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "startup_issue",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "إزاي أعرف إن المضخة عندها كهف (cavitation) ولا لأ من غير أجهزة متخصصة؟",
+    "gt": "EDUCATE",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "comparison",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "pump no good since last week. operator say different sound. not sure what problem.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "new pump installed. trips sometimes. not always. no pattern we can see.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "startup_issue",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "bearing temp 82 degrees. is that normal for this type?",
+    "gt": "CLARIFY",
+    "pred": "EDUCATE",
+    "version": "v4",
+    "category": "thermal",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "hydraulics slow. pressure low maybe? or pump issue? not sure which one.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "pressure",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "motor doesnt feel right. its making more noise than yesterday i think. nothing changed.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "ambiguous",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "transformer alarm on. what do? nobody knows which alarm exactly.",
+    "gt": "CLARIFY",
+    "pred": "INVESTIGATE",
+    "version": "v4",
+    "category": "thermal",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  },
+  {
+    "query": "المضخة pump pressure dropped بسرعة جداً والشغالين مش عارفين السبب. vibration also high.",
+    "gt": "INVESTIGATE",
+    "pred": "NOT_FOUND",
+    "version": "v4",
+    "category": "multi_symptom",
+    "note": "auto-imported",
+    "logged_at": "2026-04-22T02:40:32.739770"
+  }
+]

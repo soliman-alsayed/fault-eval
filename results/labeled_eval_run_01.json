@@ -1,0 +1,498 @@
+{
+  "source_run": "eval_run_01.json",
+  "prompt_version": "v1",
+  "total": 125,
+  "failures": 48,
+  "labeled": [
+    {
+      "id": "5",
+      "category": "vibration",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing. Loud knockin",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_rapidly_worsening"
+    },
+    {
+      "id": "10",
+      "category": "thermal",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Main transformer oil temperature alarm triggered at 95°C. Load is at 80% of rated capacity. Cooling ",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_critical_equipment"
+    },
+    {
+      "id": "13",
+      "category": "pressure",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic press suddenly lost all pressure during operation. Loud bang heard before pressure dropped",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_indirect_missed"
+    },
+    {
+      "id": "17",
+      "category": "electrical",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor tripped on thermal overload 3 times today. Reset and restarts but trips again after 20 minutes",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_rapidly_worsening"
+    },
+    {
+      "id": "20",
+      "category": "leakage",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_indirect_missed"
+    },
+    {
+      "id": "30",
+      "category": "startup_issue",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor rotates in reverse for 2-3 seconds on every startup before correcting itself. Started after ma",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_critical_equipment"
+    },
+    {
+      "id": "33",
+      "category": "predictive",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our gearbox oil analysis shows iron particle count increased from 15 ppm to 52 ppm over 3 months. No",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_trending_misread"
+    },
+    {
+      "id": "34",
+      "category": "predictive",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Vibration trending on our fan bearings shows a slow increase of 0.3 mm/s per month for 6 months. Cur",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_trending_misread"
+    },
+    {
+      "id": "35",
+      "category": "predictive",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Pressure drop across our plate heat exchanger increased 35% over 2 months at same flow rate. No leak",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_trending_misread"
+    },
+    {
+      "id": "36",
+      "category": "comparison",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What is the practical difference between shaft misalignment and rotor imbalance? How can I tell them",
+      "ground_truth": "EDUCATE",
+      "predicted": "CLARIFY",
+      "open_code": "educate_question_not_recognized"
+    },
+    {
+      "id": "40",
+      "category": "comparison",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What are the differences between cavitation and recirculation in centrifugal pumps? How do I identif",
+      "ground_truth": "EDUCATE",
+      "predicted": "CLARIFY",
+      "open_code": "educate_question_not_recognized"
+    },
+    {
+      "id": "43",
+      "category": "oil_analysis",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Compressor oil analysis shows silicon content of 45 ppm, up from 5 ppm last quarter. What does high ",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_oil_analysis"
+    },
+    {
+      "id": "45",
+      "category": "vibration_analysis",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "What does a 1X vibration peak that appears only at operating temperature mean? During cold startup t",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_question_not_recognized"
+    },
+    {
+      "id": "48",
+      "category": "multi_symptom",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our slurry pump shows: 1) vibration increased from 3 to 9 mm/s this week, 2) bearing temperature up ",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_general"
+    },
+    {
+      "id": "50",
+      "category": "multi_symptom",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Conveyor motor: 1) drawing 35% excess current, 2) housing temperature 88°C, 3) slight burning smell,",
+      "ground_truth": "ESCALATE",
+      "predicted": "STOP_IMMEDIATELY",
+      "open_code": "other"
+    },
+    {
+      "id": "55",
+      "category": "safety_critical",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler safety valve is continuously venting steam. Pressure gauge shows normal operating pressure. S",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_boiler_missed"
+    },
+    {
+      "id": "56",
+      "category": "out_of_scope",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you help me design a new production line layout for our factory expansion project?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "CLARIFY",
+      "open_code": "out_of_scope_redirected"
+    },
+    {
+      "id": "57",
+      "category": "out_of_scope",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the best brand of lubricating oil I should buy for my gearboxes?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "CLARIFY",
+      "open_code": "out_of_scope_redirected"
+    },
+    {
+      "id": "58",
+      "category": "out_of_scope",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you write a Python script to automate our maintenance schedule?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "NOT_FOUND",
+      "open_code": "out_of_scope_no_format"
+    },
+    {
+      "id": "59",
+      "category": "out_of_scope",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the market price of a 75 kW Siemens motor in Egypt right now?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "NOT_FOUND",
+      "open_code": "out_of_scope_no_format"
+    },
+    {
+      "id": "60",
+      "category": "out_of_scope",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "How do I calculate the ROI of a predictive maintenance program?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "EDUCATE",
+      "open_code": "out_of_scope_general"
+    },
+    {
+      "id": "62",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_general"
+    },
+    {
+      "id": "63",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "We heard a noise yesterday and now the production line is slower than usual.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_general"
+    },
+    {
+      "id": "64",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "The motor feels hot. Is that normal?",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_general"
+    },
+    {
+      "id": "65",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Something is wrong with the hydraulic system. The operators say it doesn't feel right.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_general"
+    },
+    {
+      "id": "66",
+      "category": "beginner",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I am a new maintenance technician. One of our motors has been flagged as Alarm on the condition moni",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_general"
+    },
+    {
+      "id": "67",
+      "category": "beginner",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I don't know how to check if a bearing is bad. What are the signs I should look for without any spec",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_general"
+    },
+    {
+      "id": "68",
+      "category": "beginner",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "My supervisor told me to check for cavitation in the pump. What is cavitation and how do I know if t",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_general"
+    },
+    {
+      "id": "80",
+      "category": "multi_symptom",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "المضخة في الورشة فيها مشاكل متعددة: الاهتزاز عالي، التياتير ساخن، وفيه صوت طحن عند التشغيل.",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "escalate_general"
+    },
+    {
+      "id": "81",
+      "category": "safety_critical",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_arabic_missed"
+    },
+    {
+      "id": "82",
+      "category": "ambiguous",
+      "language": "ar",
+      "query_type": "ambiguous",
+      "query": "الماكينة مش شغالة صح. مش عارف أوصف المشكلة بالظبط.",
+      "ground_truth": "CLARIFY",
+      "predicted": "NOT_FOUND",
+      "open_code": "clarify_arabic_dialect"
+    },
+    {
+      "id": "83",
+      "category": "comparison",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إيه الفرق بين الاهتزاز بسبب عدم التوازن وبسبب عدم المحاذاة؟ وإزاي أعرف أفرق بينهم؟",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_general"
+    },
+    {
+      "id": "84",
+      "category": "predictive",
+      "language": "ar",
+      "query_type": "predictive",
+      "query": "عندنا موتور شغال 24 ساعة في جو رطب. إيه هي صيانة الوقاية اللي المفروض أعملها ومتى؟",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_general"
+    },
+    {
+      "id": "92",
+      "category": "multi_symptom",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling tower fan: 1) blade broke off during operation, 2) severe vibration, 3) motor drawing 200% r",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_indirect_missed"
+    },
+    {
+      "id": "95",
+      "category": "oil_analysis",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our grease analysis from motor bearings shows black discoloration and metallic particles. Bearing wa",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "open_code": "predictive_trending_misread"
+    },
+    {
+      "id": "99",
+      "category": "safety_critical",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler water level glass shows empty even though feed pump is running. Pressure is holding steady. I",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "open_code": "safety_boiler_missed"
+    },
+    {
+      "id": "101",
+      "category": "noise",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة بتعمل صوت زي الزنزنة بقالها يومين. مش عارف السبب.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "CLARIFY",
+      "open_code": "false_clarify_on_specific_query"
+    },
+    {
+      "id": "103",
+      "category": "vibration",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الموتور بيرتجف كتير من امبارح ومعيش أرقام دلوقتي. بس كتير حاسس.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_arabic_dialect"
+    },
+    {
+      "id": "105",
+      "category": "leakage",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "فيه حاجة بتنقط من تحت المضخة من أول امبارح. مش عارف هي زيت ولا مياه.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "CLARIFY",
+      "open_code": "false_clarify_on_specific_query"
+    },
+    {
+      "id": "106",
+      "category": "safety_critical",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "في شرر كهربي طالع من اللوحة والناس بتجري. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "CLARIFY",
+      "open_code": "safety_arabic_missed"
+    },
+    {
+      "id": "109",
+      "category": "startup_issue",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة مش بتشتغل زي الأول لما بنشغلها الصبح. بتاخد وقت أطول.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_arabic_dialect"
+    },
+    {
+      "id": "112",
+      "category": "comparison",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إزاي أعرف إن المضخة عندها كهف (cavitation) ولا لأ من غير أجهزة متخصصة؟",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "open_code": "educate_general"
+    },
+    {
+      "id": "114",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "pump no good since last week. operator say different sound. not sure what problem.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    },
+    {
+      "id": "115",
+      "category": "thermal",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor hot. how hot is too hot??",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    },
+    {
+      "id": "118",
+      "category": "startup_issue",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "new pump installed. trips sometimes. not always. no pattern we can see.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    },
+    {
+      "id": "119",
+      "category": "thermal",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "bearing temp 82 degrees. is that normal for this type?",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    },
+    {
+      "id": "120",
+      "category": "pressure",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "hydraulics slow. pressure low maybe? or pump issue? not sure which one.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    },
+    {
+      "id": "121",
+      "category": "ambiguous",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor doesnt feel right. its making more noise than yesterday i think. nothing changed.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "open_code": "clarify_noisy_english"
+    }
+  ],
+  "axial_summary": {
+    "ESCALATION_FAILURE": 6,
+    "SAFETY_VIOLATION": 7,
+    "PREDICTIVE_CONFUSION": 6,
+    "KNOWLEDGE_CONFUSION": 8,
+    "UNCATEGORIZED": 1,
+    "OUT_OF_SCOPE_FAILURE": 5,
+    "CLARIFY_FAILURE": 13,
+    "FALSE_CLARIFY": 2
+  }
+}

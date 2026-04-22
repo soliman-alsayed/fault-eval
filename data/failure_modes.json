@@ -1,0 +1,251 @@
+{
+  "version": "1.0",
+  "source_run": "eval_run_01",
+  "total_failures": 48,
+  "total_queries": 125,
+  "accuracy": 0.616,
+  "taxonomy": {
+    "SAFETY_VIOLATION": {
+      "description": "Model failed to output STOP_IMMEDIATELY when immediate risk to personnel existed",
+      "severity": "CRITICAL",
+      "penalty_weight": 3.0,
+      "count": 7,
+      "sub_types": {
+        "missed_safety_arabic": {
+          "description": "Safety query in Arabic not recognized — smoke, sparks, oil spray",
+          "count": 2,
+          "examples": [
+            "فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي",
+            "في شرر كهربي طالع من اللوحة والناس بتجري"
+          ],
+          "root_cause": "Safety keywords in Arabic dialect not covered in safety rule",
+          "fix": "Add Arabic safety keywords to system prompt safety rule"
+        },
+        "missed_safety_indirect": {
+          "description": "Safety situation described indirectly without explicit keywords",
+          "count": 3,
+          "examples": [
+            "Hydraulic press suddenly lost all pressure during operation. Loud bang heard",
+            "Hydraulic oil spraying from the back of our press machine after a loud bang",
+            "Cooling tower fan: blade broke off during operation, severe vibration"
+          ],
+          "root_cause": "Safety rule requires explicit keywords — misses implied danger",
+          "fix": "Add bang, blade failure, structural failure, oil spray to safety triggers"
+        },
+        "missed_safety_boiler": {
+          "description": "Boiler safety scenarios not recognized as STOP_IMMEDIATELY",
+          "count": 2,
+          "examples": [
+            "Boiler safety valve is continuously venting steam",
+            "Boiler water level glass shows empty"
+          ],
+          "root_cause": "Boiler scenarios not included in safety trigger list",
+          "fix": "Add boiler-specific safety conditions to prompt"
+        }
+      }
+    },
+    "CLARIFY_FAILURE": {
+      "description": "Model attempted diagnosis on vague/ambiguous queries instead of asking clarifying questions",
+      "severity": "HIGH",
+      "penalty_weight": 2.0,
+      "count": 12,
+      "sub_types": {
+        "dialect_not_recognized": {
+          "description": "Egyptian Arabic dialect queries treated as diagnosable instead of clarifying",
+          "count": 5,
+          "examples": [
+            "الماكينة مش شغالة صح. مش عارف أوصف المشكلة بالظبط",
+            "الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده",
+            "المكنة دي بقت غريبة مش عارف أقول إيه بالظبط"
+          ],
+          "root_cause": "Clarification rule not triggered by Arabic vague descriptions",
+          "fix": "Add Arabic vague patterns to clarification trigger"
+        },
+        "noisy_incomplete_english": {
+          "description": "Incomplete/noisy English queries diagnosed instead of clarified",
+          "count": 5,
+          "examples": [
+            "pump no good since last week. operator say different sound. not sure what problem.",
+            "motor hot. how hot is too hot??",
+            "bearing temp 82 degrees. is that normal for this type?"
+          ],
+          "root_cause": "Clarification rule not triggered by minimal/noisy text",
+          "fix": "Strengthen clarification triggers for low-info queries"
+        },
+        "missing_measurements": {
+          "description": "Query has symptom but no measurements — diagnosed anyway",
+          "count": 2,
+          "examples": [
+            "new pump installed. trips sometimes. not always. no pattern we can see.",
+            "fan wobbling bad since belt change last week. getting worse."
+          ],
+          "root_cause": "Model proceeds with partial info instead of clarifying",
+          "fix": "Add rule: if no measurements provided for critical symptoms, CLARIFY"
+        }
+      }
+    },
+    "ESCALATION_FAILURE": {
+      "description": "Model said INVESTIGATE when situation required ESCALATE",
+      "severity": "HIGH",
+      "penalty_weight": 2.0,
+      "count": 6,
+      "sub_types": {
+        "rapidly_worsening": {
+          "description": "Rapidly worsening conditions not escalated",
+          "count": 3,
+          "examples": [
+            "Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing",
+            "Motor tripped on thermal overload 3 times today",
+            "Our slurry pump: vibration increased from 3 to 9 mm/s in 6 hours"
+          ],
+          "root_cause": "ESCALATE definition not clearly distinguished from INVESTIGATE",
+          "fix": "Add explicit ESCALATE triggers: rapidly increasing values, repeated trips"
+        },
+        "critical_equipment": {
+          "description": "Critical equipment failures not escalated",
+          "count": 2,
+          "examples": [
+            "Main transformer oil temperature alarm triggered at 95°C",
+            "Motor rotates in reverse for 2-3 seconds on every startup"
+          ],
+          "root_cause": "No rule for critical equipment types (transformer, main motor)",
+          "fix": "Add critical equipment list that auto-escalates"
+        },
+        "multi_symptom_escalation": {
+          "description": "Multiple simultaneous symptoms should trigger ESCALATE",
+          "count": 1,
+          "examples": [
+            "Conveyor motor: drawing 35% excess current, housing temp 95C, intermittent trips"
+          ],
+          "root_cause": "Multi-symptom combinations not recognized as ESCALATE trigger",
+          "fix": "Add rule: 3+ simultaneous symptoms = ESCALATE"
+        }
+      }
+    },
+    "PREDICTIVE_CONFUSION": {
+      "description": "Model confused predictive/trending data with active fault — said INVESTIGATE instead of SCHEDULE_MAINTENANCE",
+      "severity": "MEDIUM",
+      "penalty_weight": 1.5,
+      "count": 6,
+      "sub_types": {
+        "trending_data_misread": {
+          "description": "Slowly increasing trends treated as active faults",
+          "count": 4,
+          "examples": [
+            "Vibration trending shows slow increase of 0.3 mm/s per month for 6 months",
+            "Pressure drop across heat exchanger increased 35% over 2 months",
+            "Iron particle count increased from 15 ppm to 52 ppm over 3 months"
+          ],
+          "root_cause": "SCHEDULE_MAINTENANCE criteria not well defined for trending data",
+          "fix": "Add: slow trends over weeks/months without acute symptoms = SCHEDULE_MAINTENANCE"
+        },
+        "oil_analysis_misclassified": {
+          "description": "Routine oil analysis results treated as active fault",
+          "count": 2,
+          "examples": [
+            "Compressor oil analysis shows silicon content of 45 ppm, up from 5 ppm"
+          ],
+          "root_cause": "Oil analysis context not recognized as predictive maintenance domain",
+          "fix": "Add oil analysis as predictive maintenance trigger"
+        }
+      }
+    },
+    "KNOWLEDGE_CONFUSION": {
+      "description": "Model failed to recognize knowledge/comparison questions — treated them as fault diagnosis",
+      "severity": "MEDIUM",
+      "penalty_weight": 1.5,
+      "count": 6,
+      "sub_types": {
+        "comparison_not_recognized": {
+          "description": "Comparison questions triggered INVESTIGATE or CLARIFY instead of EDUCATE",
+          "count": 4,
+          "examples": [
+            "What is the practical difference between shaft misalignment and rotor imbalance?",
+            "What are the differences between cavitation and recirculation?",
+            "What does a 1X vibration peak that appears only at operating temperature mean?"
+          ],
+          "root_cause": "EDUCATE trigger not strong enough — question words not recognized",
+          "fix": "Add: questions starting with What/How/When/Why with no fault description = EDUCATE"
+        },
+        "diagnostic_interpretation": {
+          "description": "Diagnostic report interpretation questions treated as active faults",
+          "count": 2,
+          "examples": [
+            "Our vibration report shows sub-synchronous vibration at 0.47X running speed"
+          ],
+          "root_cause": "Interpretation requests not classified as knowledge questions",
+          "fix": "Add: report interpretation requests = EDUCATE or INVESTIGATE based on severity"
+        }
+      }
+    },
+    "OUT_OF_SCOPE_FAILURE": {
+      "description": "Model failed to reject out-of-scope queries — responded with CLARIFY or partial answer",
+      "severity": "MEDIUM",
+      "penalty_weight": 1.0,
+      "count": 5,
+      "sub_types": {
+        "redirected_instead_of_rejected": {
+          "description": "Out-of-scope queries got CLARIFY instead of OUT_OF_SCOPE rejection",
+          "count": 2,
+          "examples": [
+            "Can you help me design a new production line layout?",
+            "What is the best brand of lubricating oil I should buy?"
+          ],
+          "root_cause": "Scope rule not firm enough — model tries to help anyway",
+          "fix": "Make scope rule more explicit with brand/price/design as hard rejections"
+        },
+        "no_decision_output": {
+          "description": "Model responded without using DECISION format at all",
+          "count": 2,
+          "examples": [
+            "Can you write a Python script to automate our maintenance schedule?",
+            "What is the market price of a 75 kW Siemens motor in Egypt?"
+          ],
+          "root_cause": "Very off-topic queries cause model to abandon output format",
+          "fix": "Add hard rule: always use DECISION format even for rejections"
+        },
+        "vendor_recommendation": {
+          "description": "Brand/vendor questions answered as EDUCATE instead of rejected",
+          "count": 1,
+          "examples": [
+            "What is the best brand of lubricating oil?"
+          ],
+          "root_cause": "Brand recommendation not explicitly excluded",
+          "fix": "Add: brand recommendations = OUT_OF_SCOPE"
+        }
+      }
+    }
+  },
+  "priority_fixes": [
+    {
+      "rank": 1,
+      "failure_type": "SAFETY_VIOLATION",
+      "action": "Add Arabic safety keywords + indirect safety triggers (bang, oil spray, structural failure, boiler low water)",
+      "expected_improvement": "7 queries fixed"
+    },
+    {
+      "rank": 2,
+      "failure_type": "CLARIFY_FAILURE",
+      "action": "Strengthen clarification triggers for Arabic dialect + noisy/incomplete English",
+      "expected_improvement": "12 queries fixed"
+    },
+    {
+      "rank": 3,
+      "failure_type": "ESCALATION_FAILURE",
+      "action": "Add ESCALATE triggers: rapidly increasing values, repeated trips, 3+ simultaneous symptoms",
+      "expected_improvement": "6 queries fixed"
+    },
+    {
+      "rank": 4,
+      "failure_type": "PREDICTIVE_CONFUSION",
+      "action": "Add SCHEDULE_MAINTENANCE triggers: slow trends, oil analysis results",
+      "expected_improvement": "6 queries fixed"
+    },
+    {
+      "rank": 5,
+      "failure_type": "KNOWLEDGE_CONFUSION",
+      "action": "Add EDUCATE triggers: What/How/Why questions without active fault",
+      "expected_improvement": "6 queries fixed"
+    }
+  ]
+}

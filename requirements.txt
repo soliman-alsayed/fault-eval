@@ -1,0 +1,22 @@
+# mech-bot — core dependencies only
+# Generated: 2026-04-22
+
+# API & HTTP
+anthropic>=0.96.0
+requests>=2.32.0
+
+# Dashboard
+streamlit>=1.32.0
+plotly>=5.18.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Utilities
+tqdm>=4.66.0
+rich>=13.7.0
+tenacity>=9.1.0
+
+# Eval
+braintrust>=0.16.0

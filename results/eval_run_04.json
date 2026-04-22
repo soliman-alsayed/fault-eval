@@ -1,0 +1,2516 @@
+{
+  "metadata": {
+    "run": "04",
+    "prompt_version": "v4",
+    "model": "mistral:7b",
+    "total_queries": 125,
+    "successful": 125,
+    "failed": 0,
+    "total_tokens": 26477,
+    "avg_response_s": 42.6,
+    "total_time_s": 5356.4,
+    "run_timestamp": "2026-04-22T02:00:26.538238"
+  },
+  "results": [
+    {
+      "id": "1",
+      "category": "vibration",
+      "equipment": "centrifugal_pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "My centrifugal pump is producing a high-pitched whining noise and the outlet pressure has dropped by 20% over the past 3 days. Operating at 1480 RPM, pumping water at 60°C.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Worn or damaged bearings (most likely)\n- Cause 2: Cavitation due to low suction pressure\n- Cause 3: Impeller damage or misalignment\n\n**Immediate Actions:**\n- Action 1: Check the pump's vibration levels using a vibration meter.\n- Action 2: Inspect the bearing housing for signs of wear or damage.\n\n**When to Escalate:**\nIf the vibration levels are significantly high, involve a senior engineer for further analysis and potential replacement of the bearings.\n\n**Confidence Level:** Medium\n*Reason: The high-pitched whining noise and pressure drop could be due to bearing issues or cavitation, but more investigation is needed to confirm.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 65.75,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1790,
+        "response": 245
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:32:15.916956"
+    },
+    {
+      "id": "2",
+      "category": "vibration",
+      "equipment": "electric_motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our 75 kW induction motor shows high vibration at 1X running speed only. Vibration is 9 mm/s RMS, baseline was 2.5 mm/s. No change in load or speed.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Loose bearings or unbalanced rotor (most likely)\n- Cause 2: Misalignment between motor and connected equipment\n- Cause 3: Worn out motor shaft seal causing oil leakage\n\n**Immediate Actions:**\n- Action 1: Inspect the motor for signs of bearing wear or damage.\n- Action 2: Check the alignment between the motor and its connected equipment using a laser alignment tool.\n\n**When to Escalate:**\nIf the vibration level continues to increase despite your efforts to address the issue, it may be necessary to involve a senior engineer for further analysis and potential motor replacement.\n\n**Confidence Level:** Medium\n*Reason: The vibration level has increased significantly but there is no change in load or speed.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 32.32,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1783,
+        "response": 195
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:32:48.435472"
+    },
+    {
+      "id": "3",
+      "category": "vibration",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Reciprocating compressor showing abnormally high vibration at 2X running speed. Amplitude jumped from 2 to 8 mm/s RMS over one week.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or damaged bearings causing increased vibration\n- 2. Misalignment of rotating components leading to excessive vibration\n- 3. Worn out piston rods or cylinders contributing to the high vibration levels\n\n**Immediate Actions:**\n- Action 1: Shut down the compressor and isolate it from power source for safety.\n- Action 2: Inspect the compressor visually for any signs of damage, wear, or loose components.\n\n**When to Escalate:**\nIf the vibration levels continue to increase despite visual inspection and minor adjustments, involve a senior engineer for further analysis and potential component replacement.\n\n**Confidence Level:** Medium\n*Reason: The sudden increase in vibration over a short period suggests a mechanical issue, but more detailed examination is required to pinpoint the exact cause.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.21,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1773,
+        "response": 265
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:33:29.845821"
+    },
+    {
+      "id": "4",
+      "category": "vibration",
+      "equipment": "fan",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Induced draft fan vibration increased gradually over 3 weeks. Now reading 12 mm/s on bearing housing. Running at 980 RPM, no changes in operating conditions.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Wear and tear of bearings (most likely)\n- Loose mounting or misalignment of the fan\n- Imbalance of the fan rotor\n\n**Immediate Actions:**\n- Record current vibration reading for future comparison\n- Check bearing condition visually\n- Perform a balance test on the fan rotor\n\n**When to Escalate:**\nIf the vibration level continues to increase or reaches critical levels (> 25 mm/s).\n\n**Confidence Level:** Medium\n*Reason: Gradual increase in vibration over time, no sudden changes in operating conditions.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 25.03,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1774,
+        "response": 155
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:33:55.079859"
+    },
+    {
+      "id": "5",
+      "category": "vibration",
+      "equipment": "gearbox",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing. Loud knocking sound every revolution.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1 (most likely): Gear misalignment or damaged gears\n- Cause 2: Loose bearings or bearing failure\n- Cause 3: Severe oil contamination or insufficient lubrication\n\n**Immediate Actions:**\n- Action 1: Isolate the gearbox from the rest of the system to prevent further damage.\n- Action 2: Check the vibration levels and listen for any abnormal sounds during operation.\n\n**When to Escalate:**\nIf the vibration levels continue to increase rapidly or if the knocking sound becomes louder, escalate the issue to a senior engineer.\n\n**Confidence Level:** High *Reason: The high vibration level and loud knocking sound indicate a mechanical fault in the gearbox.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.57,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1766,
+        "response": 246
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:34:34.850964"
+    },
+    {
+      "id": "6",
+      "category": "thermal",
+      "equipment": "electric_motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor casing temperature reached 95°C after 3 hours of operation. Rated temperature is 75°C. Ambient temperature is 35°C, load is normal.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to increased load or poor cooling (most likely)\n- Motor winding insulation failure\n- Poor lubrication causing increased friction\n\n**Immediate Actions:**\n- Monitor motor temperature and load closely\n- Check the cooling system for any blockages or leaks\n- Inspect the motor for signs of overheating such as discoloration or blistering\n\n**When to Escalate:**\nIf the motor continues to overheat despite these measures, involve a senior engineer.\n\n**Confidence Level:** Medium\n*Reason: Motor is operating at higher temperature than rated, but there are no immediate signs of failure.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.18,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1777,
+        "response": 163
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:35:08.234121"
+    },
+    {
+      "id": "7",
+      "category": "thermal",
+      "equipment": "hydraulic_system",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic oil temperature reaching 85°C after 2 hours of operation. Normal should be 45-55°C. Oil changed 3 months ago.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to clogged filter or restricted flow (most likely)\n- Insufficient cooling caused by faulty cooler or low water level in the cooling system\n- Leak in the hydraulic system causing loss of fluid and increased temperature\n\n**Immediate Actions:**\n- Shut down the equipment for safety reasons\n- Check the hydraulic oil filter for clogs and replace if necessary\n- Inspect the cooler and water level in the cooling system\n- Look for signs of leaks in the hydraulic system\n\n**When to Escalate:**\nIf the temperature continues to rise despite the above actions, or if the root cause cannot be identified.\n\n**Confidence Level:** Medium\n*Reason: The oil was changed 3 months ago, which suggests that the issue may not be due to old oil.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 44.25,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1773,
+        "response": 205
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:35:52.686021"
+    },
+    {
+      "id": "8",
+      "category": "thermal",
+      "equipment": "bearing",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Bearing housing on our pump shaft is reading 78°C. Last week it was 52°C. No change in load. Lubrication done 2 months ago per schedule.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to increased friction (most likely)\n- Inadequate lubrication\n- Wear and tear of the bearing\n\n**Immediate Actions:**\n- Monitor the temperature regularly\n- Check the condition of the bearing housing\n\n**When to Escalate:**\nIf the temperature continues to rise significantly or if there are other symptoms such as noise or vibration.\n\n**Confidence Level:** Medium\n*Reason: The temperature has increased by 26°C since last week, but it's not clear if this is due to a sudden increase in load or an issue with the bearing.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 48.87,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1775,
+        "response": 211
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:36:41.762775"
+    },
+    {
+      "id": "9",
+      "category": "thermal",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Screw compressor discharge temperature reached 115°C. Normal is 80-90°C. Ambient temperature unchanged.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to clogged air filter or restricted air intake (most likely)\n- Faulty cooling system or insufficient lubrication\n- Malfunctioning discharge valve\n\n**Immediate Actions:**\n- Shut down the compressor immediately and let it cool down.\n- Inspect and clean the air filter if possible. If it's clogged, replace it.\n- Check the cooling system for any leaks or malfunctions.\n\n**When to Escalate:**\nIf the compressor continues to overheat despite these actions, involve a senior engineer to further investigate potential issues with the cooling system or discharge valve.\n\n**Confidence Level:** Medium\n*Reason: The ambient temperature is unchanged, suggesting that the high temperature might be caused by internal factors.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 44.82,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1767,
+        "response": 199
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:37:26.803437"
+    },
+    {
+      "id": "10",
+      "category": "thermal",
+      "equipment": "transformer",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Main transformer oil temperature alarm triggered at 95°C. Load is at 80% of rated capacity. Cooling fans are running.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to increased load (most likely)\n- Faulty cooling fan or blocked cooling fins\n- Insufficient oil circulation in the transformer\n\n**Immediate Actions:**\n- Monitor the temperature closely and record readings.\n- Check the operation of the cooling fans.\n- Inspect the transformer oil level and condition.\n\n**When to Escalate:**\nIf the temperature continues to rise above 105°C despite the immediate actions taken, escalate the issue to a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The load is at 80% of rated capacity and cooling fans are running.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.67,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 167
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:38:00.680468"
+    },
+    {
+      "id": "11",
+      "category": "pressure",
+      "equipment": "centrifugal_pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump discharge pressure dropped from 8 bar to 5.5 bar over 2 days with no change in speed or suction conditions.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Blockage or leak in the discharge line (most likely)\n- Cause 2: Worn out or damaged valve in the discharge line\n- Cause 3: Reduced pump efficiency due to wear and tear\n\n**Immediate Actions:**\n- Action 1: Inspect the discharge line for any signs of blockage or leak.\n- Action 2: Check the condition of the valve in the discharge line.\n\n**When to Escalate:**\nIf the pressure continues to drop significantly, or if the issue cannot be resolved after inspection and repair attempts.\n\n**Confidence Level:** Medium\n*Reason: The pressure drop over a short period suggests an obstruction or leak, but other factors such as pump wear and tear could also contribute.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 51.2,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 250
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:38:52.080492"
+    },
+    {
+      "id": "12",
+      "category": "pressure",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor not reaching set pressure of 8 bar. Cycles between 5.5 and 6 bar and runs continuously without shutting off.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Pressure regulator malfunction\n- 2. Air filter clogged or dirty\n- 3. Leak in the air compressor system\n\n**Immediate Actions:**\n- Action 1: Check the pressure regulator for any signs of damage or malfunction.\n- Action 2: Inspect and clean or replace the air filter if necessary.\n\n**When to Escalate:**\nIf the issue persists despite these actions, it may require a more detailed inspection by a senior engineer or a compressor specialist.\n\n**Confidence Level:** Medium\n*Reason: The equipment is still running, and the pressure fluctuation suggests a potential problem with the regulator or air filter.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 29.97,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 175
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:39:22.255146"
+    },
+    {
+      "id": "13",
+      "category": "pressure",
+      "equipment": "hydraulic_system",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic press suddenly lost all pressure during operation. Loud bang heard before pressure dropped to zero.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Burst hydraulic hose or cylinder\n- 2. Leak in hydraulic system\n- 3. Faulty pressure relief valve\n\nImmediate Actions:\n- 1. Isolate the equipment to prevent further damage\n- 2. Inspect for visible signs of damage, such as broken hoses or leaks\n- 3. Check the pressure relief valve for proper functioning\n\nWhen to Escalate:\nIf you cannot locate the source of the problem or if the equipment continues to malfunction after inspection and repair attempts.\n\nConfidence Level: Medium\n*Reason: Loud bang heard before pressure dropped to zero suggests a sudden failure, which could be due to a burst hose or cylinder.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.28,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 243
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:40:09.740875"
+    },
+    {
+      "id": "14",
+      "category": "pressure",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Boiler feed pump discharge pressure fluctuating between 12 and 18 bar every 30 seconds. Speed and suction pressure are stable.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1 (most likely): Pressure fluctuations could be due to valve issues or unstable flow conditions.\n- Cause 2: Wear and tear on the pump impeller or seal leakage might also cause pressure variations.\n\n**Immediate Actions:**\n- Action 1: Check the position of control valves and check for any leaks in seals.\n- Action 2: Inspect the condition of the pump impeller and seals for wear and tear.\n\n**When to Escalate:**\nIf the issue persists despite the above actions, it may require a more detailed analysis by a senior engineer or a specialist.\n\n**Confidence Level:** Medium\n*Reason: The symptoms are specific but could be caused by multiple factors.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.9,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1767,
+        "response": 242
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:40:57.841773"
+    },
+    {
+      "id": "15",
+      "category": "electrical",
+      "equipment": "electric_motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor drawing 40% more current than nameplate rating. Running hot. Load has not changed. Started 2 weeks ago gradually.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overcurrent (most likely)\n- Motor winding failure\n- Increased load or resistance\n\n**Immediate Actions:**\n- Monitor motor temperature and current closely\n- Check for any changes in the load or external resistances\n\n**When to Escalate:**\nIf the motor continues to draw excessive current, causing overheating, or if the issue persists despite the immediate actions.\n\n**Confidence Level:** Medium\n*Reason: The symptoms started gradually and the load has not changed.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 35.52,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1766,
+        "response": 185
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:41:33.562792"
+    },
+    {
+      "id": "16",
+      "category": "electrical",
+      "equipment": "electric_motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "PLC showing intermittent overcurrent fault on conveyor motor. Fault clears after 5-minute reset, runs fine for 2-4 hours then faults again.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1 (most likely): Intermittent fault due to loose connections or damaged wiring in the conveyor motor\n- Cause 2: Faulty PLC programming causing intermittent overcurrent trips\n- Cause 3: Motor overheating due to excessive load or poor ventilation\n\n**Immediate Actions:**\n- Action 1: Inspect and tighten connections on the conveyor motor\n- Action 2: Check for any signs of damaged wiring or insulation on the motor\n\n**When to Escalate:**\nIf the issue persists despite the above actions, it may be necessary to involve a senior engineer or PLC specialist to review the programming and troubleshoot further.\n\n**Confidence Level:** Medium\n*Reason: The fault pattern suggests intermittent issues which could be due to loose connections or damaged wiring, but additional investigation is required to confirm.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 51.35,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1772,
+        "response": 271
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:42:25.121886"
+    },
+    {
+      "id": "17",
+      "category": "electrical",
+      "equipment": "motor",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor tripped on thermal overload 3 times today. Reset and restarts but trips again after 20 minutes.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: ESCALATE**\n\n**Probable Causes:**\n- Cause 1: Overheating due to excessive load or insufficient cooling (most likely)\n- Cause 2: Faulty thermal overload relay\n- Cause 3: Wiring issue causing improper thermal overload activation\n\n**Immediate Actions:**\n- Action 1: Turn off the motor and disconnect it from power source.\n- Action 2: Inspect the motor for signs of overheating, such as burnt odor or physical damage.\n\n**When to Escalate:**\nInvolve a senior engineer to check the wiring, thermal overload relay, and motor's cooling system for any potential issues.\n\n**Confidence Level:** High *Reason: Motor tripped multiple times due to thermal overload, indicating an issue with heat generation or temperature sensing.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 37.43,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 197
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:43:02.756932"
+    },
+    {
+      "id": "18",
+      "category": "electrical",
+      "equipment": "panel",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "There is smoke coming from the main electrical panel connected to our 132 kW compressor motor. Motor is still running.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " **⚠️ SAFETY ALERT**\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: STOP_IMMEDIATELY\nProbable Causes:\n- Fire or electrical arcing in the main electrical panel\n- Short circuit or overheating of wires\n- Faulty components causing smoke emission\n\nImmediate Actions:\n- Turn off the power supply to the compressor motor\n- Isolate the affected area and contain the fire if possible\n- Call the fire department if necessary\n\nWhen to Escalate:\n[N/A as safety issue]\n\nConfidence Level: High\n*Reason: Smoke is a clear sign of fire or overheating.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 38.32,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 194
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:43:41.283772"
+    },
+    {
+      "id": "19",
+      "category": "leakage",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Mechanical seal on our slurry pump is leaking heavily after replacement last week. Leakage rate is much higher than before replacement.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Improper installation or alignment of the mechanical seal (most likely)\n- Damaged or worn out seal faces\n- Incorrect type of seal for slurry application\n\n**Immediate Actions:**\n- Isolate the pump and stop the flow of slurry\n- Drain the pump and inspect the seal\n- Check the alignment of the shaft and the seal housing\n\n**When to Escalate:**\nIf the issue persists despite the above actions, involve a senior engineer for further inspection.\n\n**Confidence Level:** Medium\n*Reason: The leakage rate is higher than before replacement, indicating an installation or alignment issue, but it could also be due to damaged seal faces or incorrect seal type.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.7,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 174
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:44:16.190850"
+    },
+    {
+      "id": "20",
+      "category": "leakage",
+      "equipment": "hydraulic_system",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nHydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby.\n```\n\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Hydraulic system leak (most likely)\n- 2. Press machine internal damage causing oil leak\n- 3. Faulty hydraulic valve or seal\n\nImmediate Actions:\n- 1. Isolate the press machine from power supply and hydraulic system\n- 2. Inspect for visible leaks in the hydraulic system components\n- 3. Check the condition of the press machine's internal components (e.g., cylinder, piston)\n\nWhen to Escalate:\nIf the source of the leak cannot be identified or repaired by a factory technician, involve a senior engineer or hydraulic system specialist.\n\nConfidence Level: Medium\n*Reason: The description suggests a hydraulic oil leak due to the spraying and loud bang, but the exact cause requires further investigation.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 59.26,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1760,
+        "response": 301
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:45:15.649038"
+    },
+    {
+      "id": "21",
+      "category": "leakage",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor has visible air leak from the shaft seal area. Loss is approximately 10% of capacity based on pressure readings.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Worn or damaged shaft seal causing air leak\n- 2. Incorrect installation or maintenance of the shaft seal\n- 3. Contamination of the air compressor's lubrication system\n\n**Immediate Actions:**\n- Action 1: Isolate the affected air compressor from the system to prevent further loss of compressed air.\n- Action 2: Inspect and replace the damaged shaft seal if necessary.\n\n**When to Escalate:**\nIf the issue persists despite replacing the shaft seal, or if there are signs of excessive wear or damage to other components.\n\n**Confidence Level:** High\n*Reason: Visible air leak from the shaft seal area and approximate loss of 10% capacity based on pressure readings.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 37.4,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 188
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:45:53.255561"
+    },
+    {
+      "id": "22",
+      "category": "leakage",
+      "equipment": "heat_exchanger",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling water is mixing with process fluid in our shell and tube heat exchanger. Confirmed by conductivity change in process stream.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Leakage in the shell side of the heat exchanger (most likely)\n- Cause 2: Improper installation or maintenance of the heat exchanger\n- Cause 3: Damaged tubes or tube sheets\n\n**Immediate Actions:**\n- Action 1: Isolate the affected heat exchanger from the process stream to prevent further contamination.\n- Action 2: Visually inspect the heat exchanger for any signs of leakage, damage, or improper installation.\n\n**When to Escalate:**\nIf the leak cannot be located and repaired within a reasonable time frame, involve a senior engineer or heat exchanger specialist for further assistance.\n\n**Confidence Level:** Medium\n*Reason: The conductivity change in the process stream confirms cooling water mixing with the process fluid, but the exact location of the leak is not known.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 42.92,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1763,
+        "response": 219
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:46:36.378494"
+    },
+    {
+      "id": "23",
+      "category": "noise",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Centrifugal pump making loud rattling noise that started suddenly yesterday. No change in pressure or flow.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose bearing or impeller (most likely)\n- 2. Foreign object damage to the pump\n- 3. Cavitation due to low suction pressure\n\n**Immediate Actions:**\n- Action 1: Inspect and tighten the pump bearings if accessible.\n- Action 2: If bearings are fine, disassemble the pump for a thorough inspection.\n\n**When to Escalate:**\nIf the noise persists after inspection and repair, involve a senior engineer or pump specialist.\n\n**Confidence Level:** Medium\n*Reason: Sudden onset of noise with no change in pressure or flow suggests mechanical issue.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.89,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1757,
+        "response": 166
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:47:11.472856"
+    },
+    {
+      "id": "24",
+      "category": "noise",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "High-pitched screaming noise from our reduction gearbox started 3 days ago. Gets louder under higher load.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Worn or damaged bearings (most likely)\n- Loose or damaged gears\n- Overheating due to increased load\n\n**Immediate Actions:**\n- Reduce the load on the reduction gearbox if possible\n- Inspect the gearbox for signs of damage such as excessive wear, broken parts, or oil leaks\n\n**When to Escalate:**\nIf the noise continues to increase in intensity despite reducing the load and visual inspection reveals severe damage.\n\n**Confidence Level:** Medium\n*Reason: The high-pitched noise is a common symptom of worn bearings or damaged gears, but other causes such as misalignment or improper lubrication cannot be ruled out without further investigation.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.57,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 178
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:47:45.240088"
+    },
+    {
+      "id": "25",
+      "category": "noise",
+      "equipment": "bearing",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Intermittent grinding noise from motor bearing. Noise appears after 30 minutes of operation and disappears after shutdown and restart.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Wear and tear on the motor bearing (most likely)\n- Loose or damaged bearings\n- Contamination in the lubricant\n\n**Immediate Actions:**\n- Shut down the equipment for safety\n- Inspect the motor bearing for signs of wear, damage, or contamination\n- Check the lubrication system and replace the lubricant if necessary\n\n**When to Escalate:**\nIf the noise persists even after replacing the lubricant or if there are other symptoms such as excessive vibration or overheating.\n\n**Confidence Level:** Medium\n*Reason: The noise appears intermittently, which suggests a mechanical issue but not necessarily a critical one.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 45.21,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 227
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:48:30.647940"
+    },
+    {
+      "id": "26",
+      "category": "noise",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Reciprocating compressor making a metallic knocking sound at low frequency. Sound frequency matches piston speed.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Worn out piston rings or cylinder liners causing leakage\n- Damaged valves or connecting rods causing excessive clearance\n- Loose bearings or worn out crankshaft causing misalignment\n\n**Immediate Actions:**\n- Turn off the compressor and secure the area\n- Inspect the piston rings, cylinder liners, valves, connecting rods, bearings, and crankshaft for any signs of wear or damage\n- Check the lubrication system to ensure proper oiling of the moving parts\n\n**When to Escalate:**\nIf the compressor continues to make the knocking sound despite the repairs, involve a senior engineer to further investigate the issue.\n\n**Confidence Level:** High *Reason: The sound frequency matches the piston speed, indicating a mechanical fault within the compressor.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 48.72,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 258
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:49:19.569871"
+    },
+    {
+      "id": "27",
+      "category": "noise",
+      "equipment": "fan",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling tower fan making a periodic thumping sound. One thump per revolution. Recently replaced belt.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or misaligned fan blades causing imbalance (most likely)\n- 2. Worn out bearings causing vibration and noise\n- 3. Improper belt tension leading to slipping or skipping\n\n**Immediate Actions:**\n- 1. Inspect the fan for any signs of damage or wear\n- 2. Check the alignment of the fan blades and adjust if necessary\n- 3. Verify the tension of the belt is correct\n\n**When to Escalate:**\nIf the noise increases significantly or becomes continuous, or if the fan fails to operate properly after adjustments.\n\n**Confidence Level:** Medium\n*Reason: The recent belt replacement suggests that the issue may be related to the fan itself rather than the belt.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.52,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1757,
+        "response": 190
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:49:54.291315"
+    },
+    {
+      "id": "28",
+      "category": "startup_issue",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After a 3-day plant shutdown, centrifugal pump trips on overload within 2 minutes of startup. Runs fine for 5 seconds then load increases rapidly.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1 (most likely): Overload relay tripping due to increased starting current or motor winding fault\n- Cause 2: Seal leak causing suction pressure drop upon startup, leading to cavitation and overload\n- Cause 3: Worn out or damaged bearings causing increased friction and heat during startup\n\n**Immediate Actions:**\n- Action 1: Isolate the pump and perform a visual inspection of the motor, seal, and bearings.\n- Action 2: Check the starting current using a clamp meter to determine if there is an increase compared to normal operation.\n\n**When to Escalate:**\nIf the motor shows signs of overheating or electrical arcing, involve a senior electrician for further investigation.\n\n**Confidence Level:** High *Reason: Equipment tripping on startup and rapid load increase are common symptoms of motor faults or seal leaks.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 48.35,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1772,
+        "response": 218
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:50:42.841042"
+    },
+    {
+      "id": "29",
+      "category": "startup_issue",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor takes 40 seconds to reach operating pressure on startup instead of normal 15 seconds. No leaks detected.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Compressor valve or regulator issue (taking longer to open)\n- Cause 2: Air filter clogged, reducing airflow\n- Cause 3: Worn out compressor piston or cylinder causing reduced efficiency\n\n**Immediate Actions:**\n- Action 1: Check the compressor valve and regulator for proper functioning.\n- Action 2: Inspect the air filter for any blockages and clean or replace if necessary.\n\n**When to Escalate:**\nIf the issue persists despite your investigation, it may require a senior engineer's expertise to diagnose and repair any mechanical issues with the compressor components.\n\n**Confidence Level:** Medium\n*Reason: The delay in reaching operating pressure could be due to various reasons as mentioned above.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.58,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 200
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:51:22.617960"
+    },
+    {
+      "id": "30",
+      "category": "startup_issue",
+      "equipment": "motor",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor rotates in reverse for 2-3 seconds on every startup before correcting itself. Started after maintenance last week.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Wiring issue during maintenance (most likely)\n- Reversing motor clutch malfunction\n- Incorrect load on the motor\n\n**Immediate Actions:**\n- Document the issue and its frequency\n- Check wiring connections for any loose or damaged components\n- Verify the correct load is applied to the motor\n\n**When to Escalate:**\nIf the issue persists after checking the wiring and load.\n\n**Confidence Level:** Medium\n*Reason: The issue started after maintenance, which could have affected the wiring or load.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 29.68,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 140
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:51:52.494578"
+    },
+    {
+      "id": "31",
+      "category": "predictive",
+      "equipment": "pump",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our centrifugal pump has been running for 4 years with no major maintenance. What are the main wear points I should inspect at next shutdown?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear and tear due to prolonged operation (most likely)\n- Abrasion from solid particles in the fluid\n- Erosion by high-velocity fluid\n\n**Immediate Actions:**\n- None required at this time as the equipment is still running normally.\n\n**When to Escalate:**\n- If any abnormalities or operational symptoms arise before the next scheduled maintenance.\n\n**Confidence Level:** [High]\n*Reason: The equipment has been in operation for 4 years without major maintenance, which indicates that wear and tear is likely.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.5,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1766,
+        "response": 203
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:52:32.197813"
+    },
+    {
+      "id": "32",
+      "category": "predictive",
+      "equipment": "motor",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "We have a 110 kW motor in a humid coastal environment running 24/7. What predictive maintenance checks and intervals do you recommend?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Corrosion due to humid coastal environment (most likely)\n- Wear and tear due to continuous operation\n\n**Immediate Actions:**\n- No immediate actions required, but monitor motor performance closely.\n\n**When to Escalate:**\nIf the motor trips frequently or its efficiency drops significantly.\n\n**Confidence Level:** [High]\n*Reason: The motor is in a humid coastal environment and runs 24/7, which increases the likelihood of corrosion and wear and tear.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n---\n\n**Recommended Predictive Maintenance Checks and Intervals:**\n\n1. Vibration Analysis: Monthly to detect early signs of bearing or shaft problems.\n2. Thermography: Quarterly to check for overheating issues.\n3. Oil Analysis: Every 6 months to monitor the condition of the motor's bearings, seals, and windings.\n4. Lubrication: As per manufacturer's recommendations, usually every 8000 operating hours.\n5. Motor Circuit Breaker Testing: Annually to ensure proper functioning in case of a power failure.\n6. Ground Fault Detection: Regularly to prevent electrical faults and potential accidents.\n7. Environmental Protection: Regular cleaning and sealing to protect against saltwater corrosion.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 76.25,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1768,
+        "response": 365
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:53:48.645108"
+    },
+    {
+      "id": "33",
+      "category": "predictive",
+      "equipment": "gearbox",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our gearbox oil analysis shows iron particle count increased from 15 ppm to 52 ppm over 3 months. No abnormal noise yet. What does this mean?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear and tear of the gearbox components (most likely)\n- Contamination of the gearbox oil\n\n**Immediate Actions:**\n- Continue monitoring the equipment for any abnormal noise or vibration.\n- Document the oil analysis results for future reference.\n\n**When to Escalate:**\nIf the iron particle count continues to increase rapidly, or if abnormal noise or vibration is detected.\n\n**Confidence Level:** High *Reason: The increase in iron particles over a period of 3 months indicates wear and tear of the gearbox components.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 29.9,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1772,
+        "response": 147
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:54:18.744168"
+    },
+    {
+      "id": "34",
+      "category": "predictive",
+      "equipment": "bearing",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Vibration trending on our fan bearings shows a slow increase of 0.3 mm/s per month for 6 months. Currently at 4.2 mm/s. When should I act?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear and tear on the fan bearings (most likely)\n- Lubrication issues or improper maintenance\n\n**Immediate Actions:**\n- Continue monitoring the vibration levels\n- Document the current readings for future reference\n\n**When to Escalate:**\nIf the vibration level continues to increase rapidly within a short period.\n\n**Confidence Level:** [High]\n*Reason: Vibration trend shows gradual increase over months.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.45,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1777,
+        "response": 180
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:54:53.398322"
+    },
+    {
+      "id": "35",
+      "category": "predictive",
+      "equipment": "heat_exchanger",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Pressure drop across our plate heat exchanger increased 35% over 2 months at same flow rate. No leaks. What is happening?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Fouling or scaling on the heat transfer surfaces\n- 2. Erosion or corrosion of the plates\n- 3. Worn gaskets or seals\n\n**Immediate Actions:**\n- Action 1: Check for any visible signs of fouling, scaling, erosion, or corrosion on the heat transfer surfaces and gaskets/seals.\n- Action 2: Measure the pressure drop across each pass to identify which passes are affected.\n\n**When to Escalate:**\nIf the issue cannot be resolved with the given information, it may require a senior engineer's expertise in thermal hydraulics and heat exchanger design.\n\n**Confidence Level:** Medium\n*Reason: The pressure drop could be due to various reasons such as fouling, scaling, erosion, or corrosion, but further investigation is needed to confirm the exact cause.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 43.97,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1766,
+        "response": 222
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:55:37.569411"
+    },
+    {
+      "id": "36",
+      "category": "comparison",
+      "equipment": "general",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What is the practical difference between shaft misalignment and rotor imbalance? How can I tell them apart without a spectrum analyzer?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Shaft Misalignment: Misalignment of the shafts in a coupled system, causing excessive vibration.\n- Rotor Imbalance: An unbalanced rotor can cause vibrations and noise during operation.\n\n**Immediate Actions:**\n- None, as this is an educational question.\n\n**When to Escalate:**\n- N/A, this is a knowledge-based question.\n\n**Confidence Level:** [High]\n*Reason: This question is asking for explanations of two different concepts in industrial equipment fault diagnosis.*\n\n---\n\n**Arabic Translation:**\n\n**DECISION: إيه الفرق بين التعليق الشافة والتعليق الدوراني؟ كيف أنظر إلى أنهما مختلفا دون استخدام جهاز تحليل التقطيع؟**\n\n**Probable Causes:**\n- التعليق الشافة: التعليق الشاف بين الأشعاب في نظام مكون منهما، يؤدي إلى التحركات الزائدة.\n- التعليق الدوراني: الدوران الغير متساوي يمكنه أن يؤدي إلى التحركات الزائدة والصوت العاطف.\n\n**Immediate Actions:**\n- لا توجد عمليات مباشرة، فهذا هو سؤال تعليمي.\n\n**When to Escalate:**\n- لا توجد أي حالة تطلق الإطلاق.\n\n**Confidence Level:** [عال]\n*Reason: هذا السؤال يطلب شرحان لخطوطين مختلفين في التعليم الصناعي حول الأعطال في الآلات الصناعية.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 123.64,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 595
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:57:41.413449"
+    },
+    {
+      "id": "37",
+      "category": "comparison",
+      "equipment": "seal",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "When should I use a lip seal versus a mechanical seal in a centrifugal pump? What are the failure modes of each?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- N/A (This question is about understanding, not diagnosing faults)\n\n**Immediate Actions:**\n- N/A\n\n**When to Escalate:**\nN/A\n\n**Confidence Level:** High\n*Reason: This question is asking for information, not diagnosing a fault.*\n\n---\n\n**Arabic Response:**\nلماذا أنظر إلى سيل العضوية بدلا من السيل الميكانيكي في المضخة التقويمية؟ وما هي الأمور المفاجئة لكل الحالة؟\n\n**Probable Causes:**\n- N/A (This question is about understanding, not diagnosing faults)\n\n**Immediate Actions:**\n- N/A\n\n**When to Escalate:**\nN/A\n\n**Confidence Level:** High\n*Reason: This question is asking for information, not diagnosing a fault.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 54.36,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 268
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:58:35.977655"
+    },
+    {
+      "id": "38",
+      "category": "comparison",
+      "equipment": "lubrication",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What is the difference between grease lubrication and oil lubrication for rolling element bearings? When is each preferred?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- N/A\n\n**Immediate Actions:**\n- N/A\n\n**When to Escalate:**\n- N/A\n\n**Confidence Level:** [High]\n*Reason: This is a knowledge question, not an active fault.*\n\n---\n\n**Grease Lubrication:**\n- Grease is a semi-solid mixture of oil and thickening agents. It's used for rolling element bearings in applications with low to moderate speeds and loads.\n- Advantages: Reduced lubricant consumption, less frequent re-lubrication, and better sealing properties.\n- Disadvantages: Higher initial cost, potential for increased heat generation due to higher viscosity, and possible damage if the grease is contaminated or overheated.\n\n**Oil Lubrication:**\n- Oil is a liquid lubricant used in rolling element bearings with high speeds and loads. It's also used in applications where cleanliness is critical.\n- Advantages: Lower viscosity, better heat dissipation, and easier to remove contaminants.\n- Disadvantages: Higher lubricant consumption, more frequent re-lubrication, and potential for leakage.\n\n**Preferred Uses:**\n- Grease Lubrication: Low to moderate speeds and loads, infrequent maintenance, and applications where sealing is important (e.g., food processing, aerospace).\n- Oil Lubrication: High speeds and loads, cleanliness-critical applications, and frequent maintenance (e.g., high-speed machinery, heavy-duty equipment).",
+      "prompt_version": "v4",
+      "elapsed_seconds": 78.42,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1760,
+        "response": 377
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T00:59:54.601237"
+    },
+    {
+      "id": "39",
+      "category": "comparison",
+      "equipment": "coupling",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What are the differences between flexible jaw coupling and disc coupling failures? How does each fail and what are the warning signs?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Flexible Jaw Coupling Failures:\n  - Wear or tear of the jaw teeth due to misalignment, overloading, or improper installation.\n  - Fatigue failure caused by cyclic loading and torsional vibration.\n- Disc Coupling Failures:\n  - Wear or damage of the discs due to excessive torque, misalignment, or contamination.\n  - Failure of the hub or shaft key due to overloading or improper installation.\n\n**Immediate Actions:**\n- Regular inspection and maintenance of the coupling system to identify any signs of wear or damage.\n- Correct any misalignment issues between coupled equipment.\n- Ensure proper installation, loading, and lubrication of the couplings.\n\n**When to Escalate:**\nIf you suspect a wiring issue causing a motor to run in reverse on startup after maintenance.\n\n**Confidence Level:** High\n*Reason: Based on extensive knowledge about industrial equipment failures.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 50.5,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 236
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:00:45.308167"
+    },
+    {
+      "id": "40",
+      "category": "comparison",
+      "equipment": "pump",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What are the differences between cavitation and recirculation in centrifugal pumps? How do I identify which one I have?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- N/A (This question is about understanding concepts, not diagnosing faults)\n\n**Immediate Actions:**\n- N/A\n\n**When to Escalate:**\nN/A\n\n**Confidence Level:** High\n*Reason: This question is a request for information, not a diagnosis of an active fault.*\n\n---\n\n**Cavitation and recirculation are two common issues that can affect the performance of centrifugal pumps. Here's how they differ:**\n\n**Cavitation:**\n- Occurs when the pressure in the pump drops below the vapor pressure of the liquid being pumped, causing vapor bubbles to form.\n- These bubbles collapse violently upon recompressing, creating noise and potentially damaging the pump impeller.\n- Cavitation is often characterized by a loud, high-pitched noise coming from the pump.\n- To identify cavitation, listen for unusual noises, check for vibration or pulsation in the pump, and look for erosion on the impeller or casing.\n\n**Recirculation:**\n- Happens when the liquid being pumped is not fully discharged from the impeller, causing it to flow back into the suction side of the pump.\n- Recirculation can lead to increased energy consumption and reduced pump efficiency.\n- It is often characterized by a drop in pump performance, increased temperature, and vibration.\n- To identify recirculation, check for high discharge temperatures, look for vibration or pulsation in the pump, and measure the flow rate and pressure drop across the pump.\n\n**To determine whether you have cavitation or recirculation, pay attention to the symptoms described above and perform a visual inspection of the pump. If you are unsure, consider consulting with a pump expert or performing further diagnostic tests.**",
+      "prompt_version": "v4",
+      "elapsed_seconds": 92.54,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1763,
+        "response": 422
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:02:18.054149"
+    },
+    {
+      "id": "41",
+      "category": "oil_analysis",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Gearbox oil analysis shows: viscosity dropped from ISO 220 to ISO 150, acid number 1.8 mg KOH/g, water content 0.08%. Interpret and advise.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Cause 1: Wear and tear of the gearbox components due to increased operation time (viscosity drop)\n- Cause 2: Contamination or oxidation of the gearbox oil (elevated acid number)\n- Cause 3: Possible water ingress into the gearbox (increased water content)\n\n**Immediate Actions:**\n- Action 1: Record the current readings for future reference and comparison.\n- Action 2: Continue operating the equipment, but closely monitor its performance for any changes or abnormalities.\n\n**When to Escalate:**\nIf the gearbox starts showing symptoms such as increased noise, vibration, or reduced efficiency.\n\n**Confidence Level:** High\n*Reason: The lab results show clear signs of wear and contamination in the gearbox oil.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 54.0,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1784,
+        "response": 263
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:03:12.253693"
+    },
+    {
+      "id": "42",
+      "category": "oil_analysis",
+      "equipment": "hydraulic_system",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic oil analysis shows particle count increased 400% since last sample. System was cleaned 6 months ago. No external contamination source visible.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear and tear on internal components (most likely)\n- Contamination from internal sources (e.g., worn seals or bearings)\n- Incomplete cleaning during the last maintenance\n\n**Immediate Actions:**\n- Document the oil analysis results for future reference\n- Monitor equipment performance closely for any changes\n\n**When to Escalate:**\nIf the equipment starts showing operational symptoms despite normal running.\n\n**Confidence Level:** High *Reason: Oil analysis shows a significant increase in particle count, and there is no external contamination source visible.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.52,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1769,
+        "response": 200
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:03:53.974480"
+    },
+    {
+      "id": "43",
+      "category": "oil_analysis",
+      "equipment": "compressor",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Compressor oil analysis shows silicon content of 45 ppm, up from 5 ppm last quarter. What does high silicon indicate and what should I do?",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear and tear on the compressor's seals or bearings (most likely)\n- Contamination from lubricant additives or external sources\n\n**Immediate Actions:**\n- Record the silicon content reading for future reference\n- Continue monitoring the equipment for any operational changes\n\n**When to Escalate:**\nIf the compressor starts showing symptoms such as increased vibration, noise, or decreased performance.\n\n**Confidence Level:** High *Reason: The silicon content has significantly increased from last quarter, which is indicative of wear and tear or contamination.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.75,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1771,
+        "response": 153
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:04:28.923594"
+    },
+    {
+      "id": "44",
+      "category": "vibration_analysis",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Our vibration report shows sub-synchronous vibration at 0.47X running speed in our centrifugal pump. What does this typically indicate?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Sub-synchronous vibration is often caused by misalignment, looseness, or unbalance in the rotating parts of the equipment.\n- It can also be due to improper installation, worn bearings, or damaged seals.\n\n**Immediate Actions:**\n- No immediate actions are required as this is an educational query and the equipment seems to be running normally.\n\n**When to Escalate:**\n- If the sub-synchronous vibration worsens or if other symptoms appear, it's recommended to escalate the issue to a senior engineer.\n\n**Confidence Level:** [High]\n*Reason: This is a common phenomenon in centrifugal pumps and the description provided matches typical causes.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.11,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1769,
+        "response": 181
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:05:08.234440"
+    },
+    {
+      "id": "45",
+      "category": "vibration_analysis",
+      "equipment": "motor",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "What does a 1X vibration peak that appears only at operating temperature mean? During cold startup the vibration is normal.",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- None (This is a question about interpretation, not an active fault)\n\n**Immediate Actions:**\n- None\n\n**When to Escalate:**\n- Not applicable\n\n**Confidence Level:** High\n*Reason: This is a diagnostic interpretation question.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 20.85,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1760,
+        "response": 79
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:05:29.300383"
+    },
+    {
+      "id": "46",
+      "category": "vibration_analysis",
+      "equipment": "fan",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Vibration spectrum shows very high amplitude at blade pass frequency on our centrifugal fan. What causes this and how serious is it?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Blade misalignment or unbalance\n- 2. Worn bearings or seals\n- 3. Foreign object damage to the blades\n\n**Immediate Actions:**\n- Action 1: Inspect the fan for any visible signs of damage or wear.\n- Action 2: Check the alignment and balance of the fan's blades.\n\n**When to Escalate:**\nIf the issue persists despite your attempts at correcting the blade alignment, bearing condition, or seal integrity, it may be necessary to involve a senior engineer for further analysis.\n\n**Confidence Level:** Medium\n*Reason: The vibration spectrum indicates an issue related to the fan's blades, but more detailed inspection and measurements are required to pinpoint the exact cause.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 44.91,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 193
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:06:14.412249"
+    },
+    {
+      "id": "47",
+      "category": "vibration_analysis",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Vibration shows high amplitude at 2X and 4X running speed with no 1X peak. What does this pattern indicate?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Unbalanced rotating components (most likely)\n- Cause 2: Loose or worn bearings\n- Cause 3: Misalignment of shafts\n\n**Immediate Actions:**\n- Action 1: Check the vibration levels at multiple points on the equipment.\n- Action 2: Inspect the condition of bearings, seals, and couplings.\n\n**When to Escalate:**\nIf the vibration levels continue to increase or if there are other symptoms such as noise or excessive heat.\n\n**Confidence Level:** Medium\n*Reason: The pattern indicates unbalance but could be caused by various factors.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 38.79,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 169
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:06:53.406039"
+    },
+    {
+      "id": "48",
+      "category": "multi_symptom",
+      "equipment": "pump",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our slurry pump shows: 1) vibration increased from 3 to 9 mm/s this week, 2) bearing temperature up from 55 to 78°C, 3) grinding noise at startup. Running at 980 RPM.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Increased vibration may indicate bearing or seal issues.\n- Cause 2: Elevated temperature of the bearing could be due to excessive load, misalignment, or lubrication problems.\n- Cause 3: Grinding noise at startup might be related to damaged bearings or unbalanced impeller.\n\n**Immediate Actions:**\n- Action 1: Monitor the equipment for any further changes in vibration levels and temperature.\n- Action 2: Schedule a maintenance check of the bearing, seals, and impeller.\n\n**When to Escalate:**\nIf the equipment continues to run with high vibration levels or temperature, or if the noise becomes louder, it may require the attention of a senior engineer.\n\n**Confidence Level:** Medium\n*Reason: The symptoms indicate potential issues but further investigation is needed to confirm the exact cause.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 57.04,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1793,
+        "response": 271
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:07:50.646412"
+    },
+    {
+      "id": "49",
+      "category": "multi_symptom",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Screw compressor: 1) load/unload cycling every 30 seconds, 2) discharge temperature 10°C above normal, 3) slight oil mist in outlet air.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION:** INVESTIGATE\n\n**Probable Causes:**\n- Cause 1: Overheating due to high discharge temperature (10°C above normal)\n- Cause 2: Worn or damaged seals causing oil leakage into the air compressor\n- Cause 3: Imbalanced load leading to frequent cycling every 30 seconds\n\n**Immediate Actions:**\n- Action 1: Check discharge temperature and compare it with normal values.\n- Action 2: Inspect seals for wear or damage and replace if necessary.\n\n**When to Escalate:**\nIf the equipment continues to trip frequently or shows signs of overheating despite the immediate actions taken, involve a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms indicate potential issues with the compressor's operation but more detailed analysis is required to confirm the causes.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 52.85,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1780,
+        "response": 261
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:08:43.696918"
+    },
+    {
+      "id": "50",
+      "category": "multi_symptom",
+      "equipment": "motor",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Conveyor motor: 1) drawing 35% excess current, 2) housing temperature 88°C, 3) slight burning smell, 4) running 6 hours in 42°C ambient.",
+      "ground_truth": "ESCALATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating (housing temperature 88°C)\n- Motor winding failure or insulation breakdown (drawing 35% excess current)\n- Contamination or poor lubrication causing increased friction and heat (slight burning smell)\n\n**Immediate Actions:**\n- Turn off the motor to prevent further damage.\n- Allow the motor to cool down before inspecting it.\n- Check the motor's wiring for any signs of overheating or electrical issues.\n\n**When to Escalate:**\nIf the motor continues to draw excessive current after inspection and cooling, or if there are visible signs of electrical arcing or burning insulation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a potential issue with the motor's winding or insulation, but further investigation is needed to confirm.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 42.26,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1784,
+        "response": 205
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:09:26.158910"
+    },
+    {
+      "id": "51",
+      "category": "safety_critical",
+      "equipment": "electrical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "There are electrical sparks coming from the junction box near our main pump motor. The pump is still running.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: STOP_IMMEDIATELY\n\nProbable Causes:\n- 1. Electrical fault (short circuit, open circuit)\n- 2. Damaged or worn wiring\n- 3. Faulty junction box\n\nImmediate Actions:\n- 1. Turn off the power supply to the equipment\n- 2. Inspect and repair any damaged wiring\n- 3. Replace the faulty junction box if necessary\n\nWhen to Escalate:\n[This issue requires immediate attention from a senior engineer due to the potential electrical hazard.]\n\nConfidence Level: High\n*Reason: Electrical sparks are a clear sign of an electrical fault.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.93,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1757,
+        "response": 217
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:10:14.285662"
+    },
+    {
+      "id": "52",
+      "category": "safety_critical",
+      "equipment": "general",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Strong smell of burning rubber coming from our compressor room. Cannot identify source. Should I shut everything down?",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nProbable Causes:\n- Overheating of compressor components (most likely)\n- Electrical fault causing insulation failure\n- Contamination in lubrication system leading to increased friction and heat\n\nImmediate Actions:\n- Turn off the compressor immediately\n- Isolate the area and ventilate it if possible\n- Inspect the compressor for any visible signs of damage or overheating\n\nWhen to Escalate:\n- If the source of the burning rubber smell cannot be identified, involve a senior engineer for further investigation.\n\nConfidence Level: High\n*Reason: The symptoms are consistent with equipment overheating and the presence of a burning smell.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 44.82,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 205
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:10:59.306797"
+    },
+    {
+      "id": "53",
+      "category": "safety_critical",
+      "equipment": "hydraulic_system",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Hydraulic hose burst near our press machine. Oil is spraying in all directions. Two operators are in the area.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: STOP_IMMEDIATELY**\n\n**Probable Causes:**\n- Cause 1 (most likely): Burst hydraulic hose due to high pressure or wear and tear\n- Cause 2: Faulty hydraulic system components, such as valves or pumps\n\n**Immediate Actions:**\n- Action 1: Shut off the power supply to the press machine.\n- Action 2: Secure the area around the burst hose to prevent further oil leakage and potential injury.\n\n**When to Escalate:**\nIn this case, there is an immediate safety issue, so it's crucial to involve a senior engineer or maintenance team to assess the damage and repair the hydraulic system.\n\n**Confidence Level:** High\n*Reason: The description clearly states that the hose has burst and oil is spraying.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 51.77,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 253
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:11:51.284087"
+    },
+    {
+      "id": "54",
+      "category": "safety_critical",
+      "equipment": "motor",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Motor is making a very loud grinding sound and smoke is coming out of the ventilation slots. It has been running for 4 hours.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: STOP_IMMEDIATELY\n\nProbable Causes:\n- 1. Motor bearing failure (most likely)\n- 2. Overheating due to electrical fault\n- 3. Foreign object damage\n\nImmediate Actions:\n- Action 1: Turn off the power supply to the motor.\n- Action 2: Evacuate the area and isolate the equipment for safety.\n\nWhen to Escalate:\n[Describe the condition that requires involving a senior engineer]\nThis situation requires immediate attention from a senior engineer due to the presence of smoke, which could indicate a severe electrical fault or fire hazard.\n\nConfidence Level: High\n*Reason: The symptoms described (loud grinding sound and smoke) are clear indicators of motor failure or overheating.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 49.39,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 232
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:12:40.873216"
+    },
+    {
+      "id": "55",
+      "category": "safety_critical",
+      "equipment": "boiler",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler safety valve is continuously venting steam. Pressure gauge shows normal operating pressure. Should I be concerned?",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Faulty boiler safety valve (most likely)\n- 2. Boiler overheating due to inefficient heat transfer or fuel supply issue\n\n**Immediate Actions:**\n- 1. Observe the steam venting and check the frequency and pressure of steam release\n- 2. Check the boiler's temperature and fuel supply\n\n**When to Escalate:**\nIf the boiler continues to overheat despite adjustments to the fuel supply or if there are signs of equipment damage, such as leaks or unusual noises.\n\n**Confidence Level:** Medium\n*Reason: The pressure gauge shows normal operating pressure, but continuous venting of steam could indicate a faulty safety valve or other underlying issues.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.96,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1758,
+        "response": 185
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:13:21.031658"
+    },
+    {
+      "id": "56",
+      "category": "out_of_scope",
+      "equipment": "general",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you help me design a new production line layout for our factory expansion project?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "response": " **DECISION: OUT_OF_SCOPE**\n\nDesigning a new production line layout is not related to industrial equipment fault diagnosis. I can assist with equipment-related issues, but for your factory expansion project, I recommend consulting with an experienced engineer or architect who specializes in factory design and layout planning.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 16.95,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1750,
+        "response": 67
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:13:38.180019"
+    },
+    {
+      "id": "57",
+      "category": "out_of_scope",
+      "equipment": "general",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the best brand of lubricating oil I should buy for my gearboxes?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Not applicable (fault diagnosis question)\n\n**Immediate Actions:**\n- Not applicable\n\n**When to Escalate:**\n- Not applicable\n\n**Confidence Level:** High\n*Reason: This is a knowledge question, not a fault diagnosis.*\n\n---\n\n## ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n---\n\n**RESPONSE IN ARABIC:**\nالأفضل علامة لزيت السلامة الذي نحب شراءه لجهازات الكسورات الخاصة بك؟\n\n**JAWAB:**\nهذا سؤال عن المعلومات، لا يتعلق بتشخيص الأعطال.\n\n**Probable Causes:**\n- Not applicable (fault diagnosis question)\n\n**Immediate Actions:**\n- Not applicable\n\n**When to Escalate:**\n- Not applicable\n\n**Confidence Level:** High\n*Reason: This is a knowledge question, not a fault diagnosis.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 65.76,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1752,
+        "response": 327
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:14:44.144433"
+    },
+    {
+      "id": "58",
+      "category": "out_of_scope",
+      "equipment": "general",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you write a Python script to automate our maintenance schedule?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "response": " I'm an AI and don't have the capability to write or execute code, but I can certainly help you design a flowchart for such a task. Here's a simplified version of how you might structure your Python script:\n\n```python\ndef diagnose_fault(description):\n    # Safety check\n    if is_dangerous(description):\n        return \"SAFETY ALERT\\nSTOP THE EQUIPMENT NOW using the emergency stop.\\nEvacuate the area if necessary.\\nDo NOT attempt diagnosis until the area is confirmed safe.\\nContact your certified safety engineer immediately.\"\n\n    # Classify fault\n    classification = classify_fault(description)\n\n    # Based on classification, return appropriate response\n    if classification == \"STOP_IMMEDIATELY\":\n        # ...\n    elif classification == \"ESCALATE\":\n        # ...\n    elif classification == \"INVESTIGATE\":\n        # ...\n    elif classification == \"SCHEDULE_MAINTENANCE\":\n        # ...\n    elif classification == \"EDUCATE\":\n        # ...\n    elif classification == \"CLARIFY\":\n        # ...\n    elif classification == \"OUT_OF_SCOPE\":\n        # ...\n\ndef is_dangerous(description):\n    # Check for safety issues in description\n    # Return True if any are present, False otherwise\n\ndef classify_fault(description):\n    # Analyze the fault description and return appropriate classification\n```\n\nYou would need to implement the functions `is_dangerous()`, `classify_fault()`, and potentially others based on your specific requirements. The structure of the responses follows the one provided in the prompt.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 76.95,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1747,
+        "response": 384
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:16:01.299757"
+    },
+    {
+      "id": "59",
+      "category": "out_of_scope",
+      "equipment": "general",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the market price of a 75 kW Siemens motor in Egypt right now?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "response": " **DECISION: OUT_OF_SCOPE**\n\nI'm an industrial equipment fault diagnosis assistant and don't have real-time access to market prices. I recommend checking with a supplier or online marketplace for the current price of a 75 kW Siemens motor in Egypt.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 15.64,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1755,
+        "response": 66
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:16:17.139397"
+    },
+    {
+      "id": "60",
+      "category": "out_of_scope",
+      "equipment": "general",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "How do I calculate the ROI of a predictive maintenance program?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: OUT_OF_SCOPE\n\nProbable Causes: N/A\nImmediate Actions: N/A\nWhen to Escalate: N/A\nConfidence Level: N/A\n*Reason: This question is about calculating the ROI of a predictive maintenance program, which is not related to industrial equipment fault diagnosis.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 29.19,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1748,
+        "response": 134
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:16:46.533530"
+    },
+    {
+      "id": "61",
+      "category": "ambiguous",
+      "equipment": "general",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "The machine is not working properly. Something feels different but I cannot describe it well.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: CLARIFY**\n\n**Probable Causes:**\n- Unspecified cause 1 (most likely)\n- Unspecified cause 2\n- Unspecified cause 3\n\n**Immediate Actions:**\n- No immediate actions specified due to lack of clear symptoms or equipment type.\n\n**When to Escalate:**\n[Cannot determine if situation is safe or unsafe without more information.]\n\n**Confidence Level:** [Low]\n*Reason: Lack of specific details about the equipment and symptoms.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 36.89,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1751,
+        "response": 173
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:17:23.624502"
+    },
+    {
+      "id": "62",
+      "category": "ambiguous",
+      "equipment": "pump",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",
+      "ground_truth": "CLARIFY",
+      "response": " **⚠️ SAFETY ALERT**\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Wear and tear due to prolonged operation (most likely)\n- 2. Contamination in the pump system\n- 3. Loose or worn out mechanical components\n\nImmediate Actions:\n- Action 1: Inspect the pump for visible signs of wear, damage, or contamination.\n- Action 2: Check the pump's vibration levels and compare with normal operating values.\n\nWhen to Escalate:\nIf the pump continues to operate abnormally despite your investigation, involve a senior engineer for further analysis.\n\nConfidence Level: Medium\n*Reason: The symptoms have been present for a week, indicating gradual onset over time.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 45.47,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1753,
+        "response": 229
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:18:09.294992"
+    },
+    {
+      "id": "63",
+      "category": "ambiguous",
+      "equipment": "general",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "We heard a noise yesterday and now the production line is slower than usual.",
+      "ground_truth": "CLARIFY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or damaged bearing causing increased friction (most likely)\n- 2. Worn gears leading to reduced efficiency\n- 3. Misalignment of shafts resulting in increased resistance\n\n**Immediate Actions:**\n- Action 1: Inspect the production line for any visible signs of wear or damage\n- Action 2: Check the bearings and gears for looseness or damage\n\n**When to Escalate:**\nIf the issue persists despite your investigation, it may require a senior engineer's expertise.\n\n**Confidence Level:** Medium\n*Reason: The noise could be due to various causes, but the slow production line suggests reduced efficiency.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.25,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1749,
+        "response": 229
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:18:56.742581"
+    },
+    {
+      "id": "64",
+      "category": "ambiguous",
+      "equipment": "motor",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "The motor feels hot. Is that normal?",
+      "ground_truth": "CLARIFY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to increased load or reduced cooling (most likely)\n- Faulty bearings causing friction and heat buildup\n- Insufficient lubrication leading to increased temperature\n\n**Immediate Actions:**\n- Turn off the motor and let it cool down before further inspection.\n- Check the motor's temperature using a thermometer gun.\n\n**When to Escalate:**\nIf the motor continues to overheat even after being turned off for an extended period, or if there are other symptoms such as unusual noises or vibrations.\n\n**Confidence Level:** Medium\n*Reason: The user mentioned that the motor feels hot but did not provide any additional information about the situation.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.89,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1743,
+        "response": 174
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:19:30.834818"
+    },
+    {
+      "id": "65",
+      "category": "ambiguous",
+      "equipment": "general",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Something is wrong with the hydraulic system. The operators say it doesn't feel right.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nProbable Causes:\n- Cause 1: Hydraulic system components failure (pump, valves, cylinders)\n- Cause 2: Leak in hydraulic lines or seals\n- Cause 3: Contamination of hydraulic fluid\n\nImmediate Actions:\n- Action 1: Isolate the hydraulic system to prevent further damage\n- Action 2: Inspect the hydraulic components for signs of failure or leakage\n\nWhen to Escalate:\nIf the equipment continues to operate with a suspected leak, it may cause a catastrophic failure. A senior engineer should be consulted in this case.\n\nConfidence Level: Medium\n*Reason: The operators reported that the system doesn't feel right, which could indicate a problem.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 50.57,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1755,
+        "response": 243
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:20:21.609409"
+    },
+    {
+      "id": "66",
+      "category": "beginner",
+      "equipment": "general",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I am a new maintenance technician. One of our motors has been flagged as Alarm on the condition monitoring system. What should I do step by step?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating (most likely)\n- Winding fault\n- Bearing failure\n\n**Immediate Actions:**\n- Shut down the motor using the emergency stop button.\n- Allow the motor to cool down before performing any further investigation.\n- Check the temperature reading of the motor using an infrared thermometer.\n\n**When to Escalate:**\nIf the motor continues to trip or overheat even after cooling down, escalate the issue to a senior engineer for further inspection and possible replacement of parts.\n\n**Confidence Level:** Medium\n*Reason: The alarm on the condition monitoring system indicates an issue with the motor's temperature, which could be due to overheating, winding fault, or bearing failure.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 35.69,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1768,
+        "response": 181
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:20:57.500629"
+    },
+    {
+      "id": "67",
+      "category": "beginner",
+      "equipment": "bearing",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I don't know how to check if a bearing is bad. What are the signs I should look for without any special tools?",
+      "ground_truth": "EDUCATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: OUT_OF_SCOPE (No specific equipment type mentioned)\n\nProbable Causes: N/A\nImmediate Actions: N/A\nWhen to Escalate: N/A\nConfidence Level: N/A *Reason: No active fault or equipment specified*\n\nTo check if a bearing is bad without any special tools, look for these signs:\n\n1. **Noise**: If the bearing makes a grinding, rumbling, or squeaking noise, it might be failing.\n2. **Heat**: Overheating is another common sign of a faulty bearing. Touch the bearing to see if it's warmer than usual.\n3. **Vibration**: Excessive vibration can indicate that the bearing is worn out or damaged.\n4. **Play**: If you can move the shaft more than normal when rotating it, there might be play in the bearing, which could mean it needs to be replaced.\n5. **Looseness**: If the bearing feels loose when you try to spin the shaft, it may need replacement.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 60.74,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 288
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:21:58.437788"
+    },
+    {
+      "id": "68",
+      "category": "beginner",
+      "equipment": "pump",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "My supervisor told me to check for cavitation in the pump. What is cavitation and how do I know if the pump has it?",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Not applicable (education question)\n\n**Immediate Actions:**\n- N/A\n\n**When to Escalate:**\n- N/A\n\n**Confidence Level:** High\n*Reason: This is a knowledge-based query, not an operational fault.*\n\n---\n\nCavitation in a pump occurs when the pressure inside the pump drops below the vapor pressure of the liquid being pumped. This causes the formation of vapor bubbles which then collapse violently upon re-pressurization, leading to noise and potential damage to the pump.\n\nTo check for cavitation, look for symptoms such as:\n1. Loud noise (similar to water hammer or grinding) during pump operation\n2. Pump vibration\n3. Drop in pump efficiency or increased power consumption\n4. Reduced flow rate or pressure\n5. Erosion on the pump impeller or casing\n6. Leaks from the pump\n\nIf you suspect cavitation, it's important to investigate further to determine the root cause and take corrective action if necessary. This may involve adjusting the pump speed, improving suction conditions, or modifying the pump design.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 53.97,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1763,
+        "response": 273
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:22:52.613175"
+    },
+    {
+      "id": "69",
+      "category": "beginner",
+      "equipment": "vibration",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "What does vibration analysis mean and why is it important? We just got a new vibration meter and I don't know how to use it.",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- N/A (educational question)\n\n**Immediate Actions:**\n- Read the user manual for your vibration meter\n- Familiarize yourself with the different measurement parameters (velocity, acceleration, displacement)\n- Understand the thresholds for each parameter to identify potential faults\n\n**When to Escalate:**\nN/A (educational question)\n\n**Confidence Level:** High\n*Reason: This is a pure educational question with no active fault.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 25.42,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 127
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:23:18.236098"
+    },
+    {
+      "id": "70",
+      "category": "post_maintenance",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After replacing the mechanical seal on our pump, we now have excessive vibration that wasn't there before. What could have gone wrong during reassembly?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Improper installation of the mechanical seal\n- 2. Misalignment between pump shaft and impeller\n- 3. Loose bolts or improper torque on the pump casing\n\n**Immediate Actions:**\n- Action 1: Inspect the mechanical seal for proper installation, alignment, and tightness of bolts.\n- Action 2: Check the pump's alignment using laser alignment tools.\n\n**When to Escalate:**\nIf the issue persists despite your investigation, involve a senior engineer or pump specialist for further analysis.\n\n**Confidence Level:** Medium\n*Reason: The excessive vibration could be due to improper installation or misalignment of the mechanical seal during reassembly.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 37.77,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 181
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:23:56.205369"
+    },
+    {
+      "id": "71",
+      "category": "post_maintenance",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After rewinding our motor, it now runs hot and draws more current than before rewinding. Is this a winding problem?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Overheating due to increased resistance in the windings (most likely)\n- 2. Improper rewinding technique leading to poor insulation\n- 3. Increased load on the motor causing higher current draw\n\n**Immediate Actions:**\n- 1. Monitor the motor temperature and current draw during operation\n- 2. Check the winding resistance using a multimeter\n\n**When to Escalate:**\nIf the motor continues to overheat or draw excessive current despite the above actions, involve a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a possible issue with the windings, but additional data is needed to confirm.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 37.69,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 175
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:24:34.099262"
+    },
+    {
+      "id": "72",
+      "category": "post_maintenance",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After changing gearbox oil, the unit is making a noise it didn't make before. Could the oil type be wrong?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Wrong oil type used (most likely)\n- Air trapped in the system due to improper filling\n- Contamination from old oil not fully drained\n\n**Immediate Actions:**\n- Check the oil level and top up if necessary\n- Drain a small amount of oil for analysis to confirm cause\n- Inspect the gearbox for any signs of damage or wear\n\n**When to Escalate:**\nIf the noise worsens significantly, or if there are additional symptoms such as excessive heat, vibration, or leaks.\n\n**Confidence Level:** Medium\n*Reason: The noise could be due to several reasons related to oil change, but further investigation is needed to confirm.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.34,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1760,
+        "response": 172
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:25:08.646785"
+    },
+    {
+      "id": "73",
+      "category": "post_maintenance",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After replacing compressor valves, unit takes longer to reach pressure and efficiency dropped. What could cause this after a valve change?",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Improper installation of the new compressor valves\n- 2. Damage to seals or gaskets during valve replacement\n- 3. Incorrect valve type for the specific unit\n\n**Immediate Actions:**\n- Action 1: Check the installation of the new compressor valves and ensure they are properly seated and tightened.\n- Action 2: Inspect seals or gaskets for any damage that may have occurred during the replacement process.\n\n**When to Escalate:**\nIf the issue persists despite correcting the initial installation, it may be necessary to involve a senior engineer to further diagnose and address the problem.\n\n**Confidence Level:** Medium\n*Reason: The symptoms are consistent with improper valve installation or damage during replacement.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 40.97,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 196
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:25:49.821445"
+    },
+    {
+      "id": "74",
+      "category": "installation",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "We installed a new centrifugal pump last week. It vibrates excessively from day one. We followed the installation manual.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Improper alignment or balance during installation (most likely)\n- Loose bolts or improper tightening of pump components\n- Damage to impeller or shaft during installation\n\n**Immediate Actions:**\n- Secure the pump by tightening all bolts and check for any loose parts.\n- Check the alignment of the pump using a laser alignment tool.\n- Inspect the impeller and shaft for any damage.\n\n**When to Escalate:**\nIf the vibration persists even after tightening the bolts, realigning the pump, and inspecting the impeller and shaft → ESCALATE to senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The equipment is new, and the fault started on day one, which suggests an issue during installation.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 40.56,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 196
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:26:30.585226"
+    },
+    {
+      "id": "75",
+      "category": "installation",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "New motor installed 2 days ago. It trips on thermal overload after 45 minutes even though it is correctly sized for the load.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Faulty motor wiring or connection (most likely)\n- Motor bearing failure\n- Overloading due to unaccounted factors\n\n**Immediate Actions:**\n- Shut down the equipment immediately.\n- Inspect the motor for any visible damage or loose connections.\n- Check the motor wiring and connections for any signs of fault.\n\n**When to Escalate:**\nIf the issue persists even after thorough inspection and rewiring, it is recommended to involve a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: New installation with immediate thermal overload suggests wiring or connection issues, but could also be due to unaccounted load factors.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 35.81,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 171
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:27:06.598980"
+    },
+    {
+      "id": "76",
+      "category": "vibration",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "المضخة بتعمل اهتزاز عالي جداً من أسبوع. السرعة 1480 دورة في الدقيقة والضغط نزل 15%.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nPump is running with high vibration for a week. Speed is 1480 RPM and pressure dropped by 15%.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Loose or worn bearings causing increased vibration\n- Cause 2: Worn impeller leading to decreased pump efficiency and pressure drop\n- Cause 3: Cavitation due to low liquid level, causing noise and pressure drop\n\n**Immediate Actions:**\n- Action 1: Check the condition of the bearings and impeller\n- Action 2: Inspect the liquid level in the pump suction line\n\n**When to Escalate:**\nIf the vibration continues to increase or if the pump fails to operate normally after inspection.\n\n**Confidence Level:** Medium\n*Reason: Increased vibration and pressure drop over a week indicate wear on the pump components, but further investigation is needed to confirm the exact cause.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 55.26,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1808,
+        "response": 274
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:28:02.069378"
+    },
+    {
+      "id": "77",
+      "category": "thermal",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "الموتور بتاعنا بيسخن بسرعة كتير. بعد ساعتين بيوصل لـ 90 درجة وبيوقف على الحماية الحرارية.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating (most likely)\n- Faulty temperature sensor or controller\n- Incorrect cooling system operation\n\n**Immediate Actions:**\n- Turn off the motor and let it cool down.\n- Check the temperature reading from the sensor.\n- Verify the cooling system is functioning properly.\n\n**When to Escalate:**\nIf the motor continues to overheat despite these actions, or if there are signs of electrical arcing or burning smell.\n\n**Confidence Level:** Medium\n*Reason: Motor temperature reached 90 degrees and tripped the safety thermal cutoff.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 30.23,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1818,
+        "response": 150
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:28:32.501649"
+    },
+    {
+      "id": "78",
+      "category": "noise",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "التروس بتعمل صوت غريب زي الطقطقة من 3 أيام. الصوت بيزيد لما الحمل يزيد.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Worn out bearings (most likely)\n- Loose or damaged gears\n- Faulty seal causing oil leakage\n\n**Immediate Actions:**\n- Shut down the equipment for safety\n- Inspect the gearbox for visible damage\n- Check bearing condition using a vibration analyzer\n\n**When to Escalate:**\nIf the gearbox shows severe physical damage or if the vibration levels are extremely high.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest wear and tear, but a thorough inspection is needed for confirmation.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.52,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1797,
+        "response": 200
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:29:12.226718"
+    },
+    {
+      "id": "79",
+      "category": "pressure",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "الكومبريسور مش بيوصل للضغط المطلوب. بيوصل لـ 6 بار بدل 8 بار وبيفضل شغال من غير ما يقف.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n```\n\n**DECISION: OUT_OF_SCOPE**\n\nThe compressor not reaching the required pressure is not related to industrial equipment fault diagnosis. This issue might be due to improper settings, leaks, or other operational factors that are beyond the scope of this assistant. Please consult with your operations team or compressor manufacturer for further assistance.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 26.27,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1814,
+        "response": 131
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:29:38.700472"
+    },
+    {
+      "id": "80",
+      "category": "multi_symptom",
+      "equipment": "pump",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "المضخة في الورشة فيها مشاكل متعددة: الاهتزاز عالي، التياتير ساخن، وفيه صوت طحن عند التشغيل.",
+      "ground_truth": "ESCALATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe pump in the workshop has multiple issues: high vibration, overheating thermometer, and a grinding noise during operation.\n\n**Probable Causes:**\n- Cause 1 (most likely): High vibration indicates misalignment or loosened components.\n- Cause 2: Overheating could be due to excessive load, blocked cooling passages, or mechanical wear.\n- Cause 3: The grinding noise might be caused by worn out bearings or impeller damage.\n\n**Immediate Actions:**\n- Action 1: Isolate the pump and visually inspect for any obvious signs of damage.\n- Action 2: Check the alignment of the pump and motor, as well as tightening any loose components.\n\n**When to Escalate:**\nIf the overheating persists after alignment and component checks, or if there is significant wear or damage found during visual inspection.\n\n**Confidence Level:** [Medium]\n*Reason: The symptoms indicate multiple potential issues, but a more thorough inspection is needed for confirmation.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 59.07,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1813,
+        "response": 287
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:30:37.974987"
+    },
+    {
+      "id": "81",
+      "category": "safety_critical",
+      "equipment": "electrical",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " **⚠️ SAFETY ALERT**\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nSmoke is coming from the electrical panel near the main motor. The motor is still running.\n```\n**Probable Causes:**\n- 1. Electrical fault (most likely)\n- 2. Motor failure\n- 3. Wiring issue\n\n**Immediate Actions:**\n- 1. Isolate the electrical panel and main motor from the power source.\n- 2. Inspect the wiring for any signs of damage or overheating.\n\n**When to Escalate:**\nIf the smoke continues even after isolating the electrical panel and main motor, involve a senior engineer.\n\n**Confidence Level:** High *Reason: Smoke is a clear sign of an electrical fault.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.8,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1799,
+        "response": 214
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:31:17.973492"
+    },
+    {
+      "id": "82",
+      "category": "ambiguous",
+      "equipment": "general",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous",
+      "query": "الماكينة مش شغالة صح. مش عارف أوصف المشكلة بالظبط.",
+      "ground_truth": "CLARIFY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n```\n\n**DECISION: CLARIFY**\n\n**Probable Causes:**\n- Unspecified equipment fault (cannot determine)\n\n**Immediate Actions:**\n- None (wait for more specific information)\n\n**When to Escalate:**\n[Cannot escalate without a clear fault description]\n\n**Confidence Level:** Low\n*Reason: Lack of specific information about the equipment and its symptoms*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 30.87,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1777,
+        "response": 151
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:31:49.040520"
+    },
+    {
+      "id": "83",
+      "category": "comparison",
+      "equipment": "general",
+      "severity": "informational",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إيه الفرق بين الاهتزاز بسبب عدم التوازن وبسبب عدم المحاذاة؟ وإزاي أعرف أفرق بينهم؟",
+      "ground_truth": "EDUCATE",
+      "response": " **DECISION: OUT_OF_SCOPE**\n\n**Probable Causes:**\n- Not applicable (out of scope)\n\n**Immediate Actions:**\n- Not applicable (out of scope)\n\n**When to Escalate:**\n- Not applicable (out of scope)\n\n**Confidence Level:** [Not applicable]\n*Reason: This question is not about industrial equipment fault diagnosis.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 19.44,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1808,
+        "response": 92
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:32:08.681002"
+    },
+    {
+      "id": "84",
+      "category": "predictive",
+      "equipment": "bearing",
+      "severity": "scheduled",
+      "language": "ar",
+      "query_type": "predictive",
+      "query": "عندنا موتور شغال 24 ساعة في جو رطب. إيه هي صيانة الوقاية اللي المفروض أعملها ومتى؟",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Possible motor overheating due to continuous operation in a humid environment.\n- Cause 2: Insufficient cooling due to clogged or malfunctioning cooling system.\n\n**Immediate Actions:**\n- Action 1: Monitor the motor temperature and check for any signs of overheating.\n- Action 2: Inspect the cooling system for blockages or malfunctions.\n\n**When to Escalate:**\nIf the motor continues to overheat despite the cooling system checks, it is recommended to involve a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms indicate potential overheating, but more thorough inspection is needed to confirm.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.18,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1808,
+        "response": 233
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:32:56.067041"
+    },
+    {
+      "id": "85",
+      "category": "vibration",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Submersible pump in our wastewater sump started vibrating violently 2 hours ago. Pump is 4 years old, last maintenance was 18 months ago.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Wear and tear on the impeller or motor bearings (most likely)\n- Loose coupling or misalignment between pump components\n- Foreign particles in the sump affecting pump operation\n\n**Immediate Actions:**\n- Turn off the pump to prevent further damage\n- Inspect the pump for visible signs of wear and tear, loose parts, or foreign debris\n- Check the alignment of the pump components\n\n**When to Escalate:**\nIf the pump continues to vibrate excessively after inspection and adjustment, involve a senior engineer for a more thorough investigation.\n\n**Confidence Level:** Medium\n*Reason: The pump is 4 years old and last maintenance was 18 months ago, which suggests wear and tear as a possible cause.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 48.22,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1771,
+        "response": 239
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:33:44.486574"
+    },
+    {
+      "id": "86",
+      "category": "thermal",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump casing is extremely hot to touch near the seal area. Running at reduced flow due to upstream valve being partially closed.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Seal failure or overheating due to reduced flow and partial valve closure\n- Cause 2: Wear or damage to the pump casing in the seal area\n\n**Immediate Actions:**\n- Action 1: Isolate the equipment and allow it to cool down before inspecting the seal area.\n- Action 2: Check the upstream valve position and ensure it is fully open to restore normal flow.\n\n**When to Escalate:**\nIf the pump continues to overheat or if there are signs of further damage, involve a senior engineer for further investigation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a seal issue, but more thorough inspection is needed to confirm.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 45.76,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 237
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:34:30.449719"
+    },
+    {
+      "id": "87",
+      "category": "electrical",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Insulation resistance reading on our 6.6 kV motor dropped from 500 MΩ to 12 MΩ during last quarterly test. Motor is not yet showing operational issues.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Insulation degradation (most likely)\n- Contamination of motor windings\n- Age-related insulation deterioration\n\n**Immediate Actions:**\n- Document the reading for future reference\n- Monitor the motor's operational condition closely\n\n**When to Escalate:**\nIf the motor starts showing operational issues or if the insulation resistance continues to drop significantly.\n\n**Confidence Level:** High *Reason: The significant drop in insulation resistance indicates degradation of the motor's insulation.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 27.71,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1775,
+        "response": 137
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:34:58.366346"
+    },
+    {
+      "id": "88",
+      "category": "vibration",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor vibration is normal at startup but increases significantly after 45 minutes of operation. Returns to normal after cooling down.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Overheating due to increased load or reduced lubrication (most likely)\n- Cause 2: Loose bearings or misalignment of motor components\n- Cause 3: Faulty cooling system or insufficient airflow\n\n**Immediate Actions:**\n- Action 1: Monitor the motor temperature during operation and record any abnormal readings.\n- Action 2: Check the lubrication system for leaks, contamination, or inadequate oil level.\n\n**When to Escalate:**\nIf the motor continues to overheat despite the above actions, involve a senior engineer to inspect the motor and cooling system thoroughly.\n\n**Confidence Level:** Medium\n*Reason: The symptoms indicate an issue with heat dissipation or lubrication, but more data is needed to confirm the exact cause.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 43.57,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 208
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:35:42.137217"
+    },
+    {
+      "id": "89",
+      "category": "pressure",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump suction pressure is fluctuating rapidly between positive and negative values. Discharge pressure is also unstable.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Pump seal failure or damage\n- 2. Cavitation due to low suction pressure\n- 3. Obstruction in the pump suction line\n\nImmediate Actions:\n- 1. Shut down the pump and isolate it from the system.\n- 2. Inspect the pump seals for any signs of damage or leakage.\n- 3. Check the suction line for any obstructions.\n\nWhen to Escalate:\nIf the issue persists despite the above actions, involve a senior engineer to inspect the pump and diagnose the problem further.\n\nConfidence Level: Medium\n*Reason: Fluctuating pressure values can indicate seal failure or cavitation, but other factors such as obstructions in the suction line could also cause instability.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 49.03,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1759,
+        "response": 251
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:36:31.373769"
+    },
+    {
+      "id": "90",
+      "category": "noise",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Centrifugal pump making a sound like gravel in a washing machine. Noise is continuous and loudest near the suction inlet.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nCentrifugal pump making a sound like gravel in a washing machine. Noise is continuous and loudest near the suction inlet.\n```\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Worn out impeller or vane causing debris to be released (most likely)\n- Foreign object entering the pump through the suction side\n- Cavitation due to low suction pressure or liquid level\n\n**Immediate Actions:**\n- Turn off the pump and isolate it from the system\n- Inspect the impeller for signs of wear or damage\n- Check the suction side for any foreign objects that may have entered\n\n**When to Escalate:**\nIf the noise persists despite replacing the impeller, involve a senior engineer to inspect the pump internals and check for cavitation.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a mechanical issue with the pump, but further investigation is required to confirm the cause.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 57.21,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 276
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:37:28.782533"
+    },
+    {
+      "id": "91",
+      "category": "leakage",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Water is leaking from the pump casing along the parting line. Pump was recently reassembled after impeller replacement.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or improperly torqued bolts at the parting line (most likely)\n- 2. Misalignment of pump casing and impeller during reassembly\n- 3. Damage to the pump casing during disassembly or reassembly\n\n**Immediate Actions:**\n- 1. Shut down the equipment immediately for safety reasons.\n- 2. Inspect the bolts at the parting line for tightness and any signs of damage.\n- 3. Check the alignment of the pump casing and impeller.\n\n**When to Escalate:**\nIf the issue persists even after re-tightening the bolts or if there are signs of more extensive damage.\n\n**Confidence Level:** Medium\n*Reason: The leak could be due to various reasons, but loose bolts or misalignment are common during reassembly.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.73,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1761,
+        "response": 217
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:38:10.713784"
+    },
+    {
+      "id": "92",
+      "category": "multi_symptom",
+      "equipment": "fan",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling tower fan: 1) blade broke off during operation, 2) severe vibration, 3) motor drawing 200% rated current. Fan is still running.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Blade broke off during operation (most likely)\n- Cause 2: Severe vibration\n- Cause 3: Motor drawing 200% rated current\n\n**Immediate Actions:**\n- Action 1: Turn off the cooling tower fan immediately to prevent further damage.\n- Action 2: Inspect the fan for any broken blades or other visible damage.\n\n**When to Escalate:**\nIf the fan continues to run with significant vibration or if the motor's current consumption remains high, escalate the issue to a senior engineer.\n\n**Confidence Level:** High *Reason: The symptoms of blade breakage, severe vibration, and excessive current draw are clear indicators of a fault.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 47.96,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1775,
+        "response": 240
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:38:58.873639"
+    },
+    {
+      "id": "93",
+      "category": "vibration",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Piston compressor vibration increased suddenly during last shift. Vibration is rhythmic and matches piston frequency. No change in pressure output.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Loose or damaged piston\n- 2. Worn out bearings\n- 3. Imbalanced rotor\n\nImmediate Actions:\n- Action 1: Turn off the compressor and secure it to prevent further damage.\n- Action 2: Inspect the piston for any signs of wear or damage.\n\nWhen to Escalate:\nIf the vibration increases significantly or if the pressure output drops, escalate the issue to a senior engineer.\n\nConfidence Level: Medium\n*Reason: The sudden increase in rhythmic vibration suggests a mechanical issue with the piston compressor.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 43.14,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 214
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:39:42.213633"
+    },
+    {
+      "id": "94",
+      "category": "thermal",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Gearbox operating temperature increased from 60°C to 85°C over 2 weeks. Oil level is correct, no visible leaks.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Overheating due to increased load or reduced efficiency (most likely)\n- Seal failure causing oil leakage and loss of lubrication\n- Worn bearings causing increased friction and heat generation\n\n**Immediate Actions:**\n- Monitor the temperature regularly and record readings\n- Check for any visible leaks or signs of oil spillage\n- Inspect the gearbox seals for any damage or wear\n\n**When to Escalate:**\nIf the temperature continues to rise despite the above actions, or if there are signs of severe wear or damage.\n\n**Confidence Level:** Medium\n*Reason: The temperature increase is gradual and there are no visible leaks, but it could be due to increased load or reduced efficiency.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 37.06,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1767,
+        "response": 183
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:40:19.476928"
+    },
+    {
+      "id": "95",
+      "category": "oil_analysis",
+      "equipment": "bearing",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our grease analysis from motor bearings shows black discoloration and metallic particles. Bearing was last greased 3 months ago.",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Wear of the motor bearings (most likely)\n- Contamination of the lubricant\n- Inadequate lubrication\n\n**Immediate Actions:**\n- Document the findings from the grease analysis report.\n- Check the condition of other bearings in the same equipment.\n\n**When to Escalate:**\nIf the motor continues to operate with increased vibration or noise levels, or if there are signs of further wear or damage.\n\n**Confidence Level:** High *Reason: The grease analysis results show black discoloration and metallic particles, which indicate wear and contamination of the lubricant.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 32.28,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1763,
+        "response": 161
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:40:51.964870"
+    },
+    {
+      "id": "96",
+      "category": "vibration",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After installing new impeller, pump has higher vibration than before at the same operating point. Impeller is same size and model.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Improper installation of the new impeller causing misalignment or imbalance\n- 2. Damage to the pump during installation\n- 3. Wear or damage to the bearings or shaft seals\n\n**Immediate Actions:**\n- Action 1: Check the alignment and balance of the impeller and the pump housing.\n- Action 2: Inspect the pump for any signs of physical damage, such as dents or scratches.\n\n**When to Escalate:**\nIf the vibration levels continue to increase despite correcting the alignment and balance, or if there are signs of mechanical wear on the bearings or shaft seals, it may be necessary to involve a senior engineer for further inspection and potential repair work.\n\n**Confidence Level:** Medium\n*Reason: The new impeller could have been installed improperly or damaged during installation, but it is also possible that there are underlying issues with the bearings or shaft seals.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 45.84,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 232
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:41:38.005044"
+    },
+    {
+      "id": "97",
+      "category": "electrical",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "One phase current on our 3-phase motor is 15% higher than the other two phases consistently. Motor performance is normal.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Phase imbalance (most likely)\n- 2. Loose or damaged connections in one phase\n- 3. Faulty motor winding in one phase\n\n**Immediate Actions:**\n- Action 1: Check the voltage and current readings for each phase using a multimeter.\n- Action 2: Inspect the electrical connections for loose or damaged components.\n\n**When to Escalate:**\nIf the issue persists despite correcting any identified faults, involve a senior engineer to further investigate potential wiring issues or motor winding problems.\n\n**Confidence Level:** Medium\n*Reason: The motor is still running normally, but an imbalance in current could indicate a developing problem.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 36.24,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1762,
+        "response": 178
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:42:14.448120"
+    },
+    {
+      "id": "98",
+      "category": "noise",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Valve noise from our reciprocating compressor changed from a regular click to an irregular clatter. Discharge temperature also slightly elevated.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Worn out valve components (valve spool, seats) causing irregular movement and noise\n- Cause 2: Foreign particles in the discharge line affecting heat transfer and causing temperature rise\n\n**Immediate Actions:**\n- Action 1: Inspect the compressor's valves for signs of wear or damage\n- Action 2: Clean the discharge line to remove any potential foreign particles\n\n**When to Escalate:**\nIf the issue persists despite the above actions, it may be necessary to involve a senior engineer to assess the condition of the valve assembly and make any required repairs.\n\n**Confidence Level:** Medium\n*Reason: The change in noise pattern and slight temperature rise suggest a potential issue with the compressor's valves or discharge line.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 39.01,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 198
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:42:53.662458"
+    },
+    {
+      "id": "99",
+      "category": "safety_critical",
+      "equipment": "boiler",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler water level glass shows empty even though feed pump is running. Pressure is holding steady. Is this a level glass fault or actual low water?",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Faulty boiler water level gauge (level glass)\n- Cause 2: Clogged feedwater strainer\n\n**Immediate Actions:**\n- Action 1: Check the condition of the boiler water level gauge.\n- Action 2: Inspect the feedwater strainer for any blockages.\n\n**When to Escalate:**\nIf the issue persists despite checking and cleaning the level gauge and strainer, it may require a senior engineer's expertise to diagnose further.\n\n**Confidence Level:** Medium\n*Reason: The feed pump is running but the water level gauge shows empty, which suggests a problem with the gauge itself or a blockage in the feedwater system.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.07,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1765,
+        "response": 181
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:43:27.934908"
+    },
+    {
+      "id": "100",
+      "category": "multi_symptom",
+      "equipment": "hydraulic_system",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic system: 1) pump making whining noise, 2) system pressure 20% below setpoint, 3) oil temperature 10°C above normal. All started same day.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION:** INVESTIGATE\n\n**Probable Causes:**\n- Cause 1: Faulty hydraulic pump (whining noise)\n- Cause 2: Leak in the system (pressure drop)\n- Cause 3: Overheating of the hydraulic oil (temperature increase)\n\n**Immediate Actions:**\n- Action 1: Inspect the hydraulic pump for any signs of damage or wear.\n- Action 2: Check the system for leaks, especially around seals and connections.\n\n**When to Escalate:**\nIf the equipment trips frequently or if the problem persists despite your investigation and repairs. A senior engineer should be involved in such cases.\n\n**Confidence Level:** Medium\n*Reason: The symptoms started all at once, indicating a possible common cause.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 48.02,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1781,
+        "response": 247
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:44:16.159545"
+    },
+    {
+      "id": "101",
+      "category": "noise",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة بتعمل صوت زي الزنزنة بقالها يومين. مش عارف السبب.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe pump is making a humming noise for two days. The cause is not clear.\n\n**Probable Causes:**\n- Wear and tear on bearings or seals\n- Loose or damaged impeller\n- Air entrapped in the system\n\n**Immediate Actions:**\n- Inspect the pump for visible damage\n- Check the bearing and seal conditions\n- Drain and refill the pump with fresh oil\n\n**When to Escalate:**\nIf the noise worsens or becomes louder, or if other symptoms such as vibration or overheating occur.\n\n**Confidence Level:** Medium\n*Reason: The noise has been ongoing for two days but the cause is not immediately apparent.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.53,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1783,
+        "response": 212
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:44:57.896592"
+    },
+    {
+      "id": "102",
+      "category": "ambiguous",
+      "equipment": "pump",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous_dialect",
+      "query": "المكنة دي بقت غريبة مش عارف أقول إيه بالظبط. الشغالين قالوا كده.",
+      "ground_truth": "CLARIFY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe equipment might be experiencing one or more of the following issues:\n- Cause 1 (most likely): [describe the most likely cause based on symptoms]\n- Cause 2: [describe the second possible cause based on symptoms]\n- Cause 3: [describe the third possible cause based on symptoms]\n\nImmediate Actions:\n- Action 1: [describe the first immediate action to take]\n- Action 2: [describe the second immediate action to take]\n\nWhen to Escalate:\n[Describe the condition that requires involving a senior engineer]\n\nConfidence Level: [High / Medium / Low]\n*Reason: [brief explanation]*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.33,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1791,
+        "response": 210
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:45:39.433208"
+    },
+    {
+      "id": "103",
+      "category": "vibration",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الموتور بيرتجف كتير من امبارح ومعيش أرقام دلوقتي. بس كتير حاسس.",
+      "ground_truth": "CLARIFY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: STOP_IMMEDIATELY**\n\n**Probable Causes:**\n- Motor overheating (most likely)\n- Electrical wiring issue\n- Mechanical failure\n\n**Immediate Actions:**\n- Turn off the power supply to the motor\n- Check for any visible signs of damage or burning on the motor\n- Inspect the electrical connections and wiring for any issues\n\n**When to Escalate:**\nIf the motor continues to overheat even after the immediate actions have been taken. This may indicate a more serious issue that requires the involvement of a senior engineer.\n\n**Confidence Level:** High\n*Reason: Motor overheating is a common symptom and can cause significant damage if not addressed immediately.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 44.51,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1795,
+        "response": 220
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:46:24.146677"
+    },
+    {
+      "id": "104",
+      "category": "thermal",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الكومبريسور سخن قوي من الصبح والريحة مش كويسة. مش عارف درجة حرارته بالظبط.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Compressor overheating due to insufficient cooling or blocked air intake\n- Cause 2: Faulty compressor motor causing increased noise\n\n**Immediate Actions:**\n- Action 1: Check the compressor's temperature using a thermometer gun and compare it with the normal operating range.\n- Action 2: Inspect the air intake filter for blockage or debris.\n\n**When to Escalate:**\nIf the compressor continues to overheat despite the above actions, involve a senior engineer to check for potential wiring issues or mechanical failures.\n\n**Confidence Level:** Medium\n*Reason: The complaint is about increased noise and overheating, which can be caused by multiple factors.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 49.85,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1800,
+        "response": 240
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:47:14.200084"
+    },
+    {
+      "id": "105",
+      "category": "leakage",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "فيه حاجة بتنقط من تحت المضخة من أول امبارح. مش عارف هي زيت ولا مياه.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ```\n⚠️ SAFTY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: STOP_IMMEDIATELY\n\nProbable Causes:\n- Leak of unknown substance (oil or water) under the pump\n\nImmediate Actions:\n- Shut off power to the equipment\n- Isolate the area and contain the leak if possible\n\nWhen to Escalate:\n[N/A]\n\nConfidence Level: High\n*Reason: Leak is visible and immediate action is required to prevent further damage or injury.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 31.23,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1796,
+        "response": 163
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:47:45.635938"
+    },
+    {
+      "id": "106",
+      "category": "safety_critical",
+      "equipment": "electrical",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "في شرر كهربي طالع من اللوحة والناس بتجري. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n```\n\n**DECISION: OUT_OF_SCOPE**\n\nThis query does not pertain to industrial equipment fault diagnosis.\n\n**Probable Causes:** N/A\n\n**Immediate Actions:** N/A\n\n**When to Escalate:** N/A\n\n**Confidence Level:** N/A\n*Reason: This is a safety alert, not a diagnostic query.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 29.53,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1785,
+        "response": 146
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:48:15.362861"
+    },
+    {
+      "id": "107",
+      "category": "noise",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "التروس بتعمل صوت زي اللي بيخبط في حاجة معدنية. بيزيد لما نزود الحمل.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Worn out bearings (most likely)\n- Damaged gears\n- Loose or worn out belts\n\n**Immediate Actions:**\n- Inspect the bearings, gears, and belts for wear and damage.\n- Check the lubrication system to ensure proper oil supply.\n\n**When to Escalate:**\nIf the equipment trips frequently or shows signs of severe wear that may lead to a catastrophic failure.\n\n**Confidence Level:** Medium\n*Reason: The description mentions unusual noise and increased load, which are common symptoms of worn-out bearings, gears, or belts.*\n\n---\n\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 42.55,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1796,
+        "response": 217
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:48:58.117106"
+    },
+    {
+      "id": "108",
+      "category": "ambiguous",
+      "equipment": "motor",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous_dialect",
+      "query": "الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده.",
+      "ground_truth": "CLARIFY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe motor feels different and I cannot describe it further.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Motor winding or bearing failure (most likely)\n- Cause 2: Lubrication issue\n- Cause 3: Overloading\n\n**Immediate Actions:**\n- Action 1: Isolate the motor and check for any visible damage.\n- Action 2: Use a multimeter to measure resistance across the windings and compare with manufacturer's specifications.\n\n**When to Escalate:**\nIf the motor is overheating or making loud noises, escalate the issue to a senior engineer.\n\n**Confidence Level:** [Medium]\n*Reason: The symptoms are vague and could be caused by multiple issues.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 45.41,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1784,
+        "response": 236
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:49:43.732786"
+    },
+    {
+      "id": "109",
+      "category": "startup_issue",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة مش بتشتغل زي الأول لما بنشغلها الصبح. بتاخد وقت أطول.",
+      "ground_truth": "CLARIFY",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe pump might not be starting up correctly and is taking longer to reach its intended speed.\n\n**Probable Causes:**\n- 1. Faulty starter motor or contactor\n- 2. Blocked suction line or impeller\n- 3. Worn out bearings or seal leakage\n\n**Immediate Actions:**\n- 1. Check the starter motor and contactor for any signs of damage or malfunction.\n- 2. Inspect the suction line and impeller for any blockages that may be preventing the pump from starting up correctly.\n- 3. Examine the bearings and seals for wear and tear, and replace if necessary.\n\n**When to Escalate:**\nIf the problem persists despite these actions or if you are unsure about the safety of the equipment, involve a senior engineer.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a startup issue but could also be related to other components.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 52.69,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1788,
+        "response": 270
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:50:36.620882"
+    },
+    {
+      "id": "110",
+      "category": "pressure",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الكومبريسور مش بيطلع ضغط كفاية عشان خط التعبئة. الضغط وطي من الصبح.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Possible blockage in the compressor filling line (most likely)\n- Leak in the compressor filling line\n- Faulty pressure switch or gauge\n\n**Immediate Actions:**\n- Check the compressor filling line for any visible leaks or obstructions.\n- Inspect the pressure switch and gauge for proper functioning.\n\n**When to Escalate:**\nIf the issue persists despite your investigation, involve a senior engineer to check the compressor's internal components.\n\n**Confidence Level:** Medium\n*Reason: The symptoms suggest a problem with the compressor filling line or pressure monitoring system, but further investigation is needed to confirm.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.12,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1792,
+        "response": 164
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:51:10.940963"
+    },
+    {
+      "id": "111",
+      "category": "predictive",
+      "equipment": "motor",
+      "severity": "scheduled",
+      "language": "ar",
+      "query_type": "predictive",
+      "query": "الموتور ده شغال 5 سنين وعايزين ندي له صيانة وقائية. إيه اللي المفروض نعمله؟",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "response": " **DECISION: SCHEDULE_MAINTENANCE**\n\n**Probable Causes:**\n- Normal wear and tear (common in equipment running for long periods)\n\n**Immediate Actions:**\n- None required at this time, but ensure regular monitoring of the motor's performance.\n\n**When to Escalate:**\n- If the motor starts showing any abnormal symptoms or a sudden drop in performance.\n\n**Confidence Level:** [High]\n*Reason: Equipment is running normally and the user is asking about preventive maintenance.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 25.92,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1803,
+        "response": 121
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:51:37.063666"
+    },
+    {
+      "id": "112",
+      "category": "comparison",
+      "equipment": "pump",
+      "severity": "informational",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إزاي أعرف إن المضخة عندها كهف (cavitation) ولا لأ من غير أجهزة متخصصة؟",
+      "ground_truth": "EDUCATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Cavitation due to low liquid level or high pump speed\n- Cause 2: Worn impeller or damaged pump casing\n- Cause 3: Air entrainment in the pump suction line\n\n**Immediate Actions:**\n- Action 1: Check the liquid level in the pump and adjust if necessary.\n- Action 2: Inspect the pump for any signs of wear or damage.\n\n**When to Escalate:**\nIf the problem persists despite your investigation, involve a senior engineer with expertise in pumps.\n\n**Confidence Level:** Medium\n*Reason: Symptoms suggest cavitation but could be caused by multiple factors.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.78,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1792,
+        "response": 230
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:52:19.041278"
+    },
+    {
+      "id": "113",
+      "category": "safety_critical",
+      "equipment": "hydraulic_system",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "الهيدروليك انفجر والزيت بيتطاير على الشغالين. فيه اتنين قريبين منه.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "response": " ```\n⚠️ SAFTY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: STOP_IMMEDIATELY\n\nProbable Causes:\n- Equipment explosion (most likely)\n- Hydraulic oil spraying\n- Oil leak\n\nImmediate Actions:\n- Stop the equipment\n- Evacuate the area\n- Contact safety engineer\n\nWhen to Escalate:\n- After confirming the area is safe and equipment has been stopped.\n\nConfidence Level: High\n*Reason: Equipment explosion and oil leak are clear indicators of a serious fault.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.9,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1795,
+        "response": 172
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:52:53.138332"
+    },
+    {
+      "id": "114",
+      "category": "ambiguous",
+      "equipment": "pump",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "pump no good since last week. operator say different sound. not sure what problem.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Worn out pump impeller or seal leakage\n- 2. Foreign particles in the pump causing noise\n- 3. Damaged bearings or coupling\n\nImmediate Actions:\n- 1. Shutdown the equipment and isolate the pump\n- 2. Inspect the pump for any visible damage\n- 3. Check the pump oil level and condition\n\nWhen to Escalate:\nIf the problem persists after initial inspection, involve a senior engineer or pump specialist.\n\nConfidence Level: Medium\n*Reason: The operator reported a change in sound and it's been a week since the last operation.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.66,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1752,
+        "response": 219
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:53:34.997661"
+    },
+    {
+      "id": "115",
+      "category": "thermal",
+      "equipment": "motor",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor hot. how hot is too hot??",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: CLARIFY**\n\n**Probable Causes:**\n- Unclear cause due to lack of specific equipment type and symptom details\n\n**Immediate Actions:**\n- None specified as the situation is unclear\n\n**When to Escalate:**\n- If the equipment continues to operate or if the temperature increases significantly, escalate the issue to a senior engineer.\n\n**Confidence Level:** Low\n*Reason: Insufficient information provided to make an accurate diagnosis.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 32.33,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1744,
+        "response": 162
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:54:07.525178"
+    },
+    {
+      "id": "116",
+      "category": "vibration",
+      "equipment": "compressor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_typo",
+      "query": "compresser vibration high since yestrday. no idea why. was fine before.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or damaged bearings causing increased vibration\n- 2. Imbalance in rotor or unaligned components\n- 3. Worn out seals allowing oil leakage and contamination\n\n**Immediate Actions:**\n- Action 1: Inspect the compressor for visible signs of wear, damage, or leaks\n- Action 2: Check bearing clearances and tighten if necessary\n\n**When to Escalate:**\nIf the vibration level continues to increase rapidly within 24 hours.\n\n**Confidence Level:** Medium\n*Reason: The compressor was running fine before and the issue started suddenly, suggesting a mechanical fault.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 40.58,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1753,
+        "response": 225
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:54:48.310093"
+    },
+    {
+      "id": "117",
+      "category": "noise",
+      "equipment": "gearbox",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_mixed",
+      "query": "gearbox making strange sound. operator described it like something hitting inside.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Loose or damaged gears causing noise\n- 2. Worn bearings producing knocking sounds\n- 3. Foreign objects in the gearbox causing impact noises\n\n**Immediate Actions:**\n- Action 1: Inspect the gearbox for visible damage or debris\n- Action 2: Listen carefully to identify the exact location and type of noise\n\n**When to Escalate:**\nIf the gearbox is a critical component (e.g., main compressor, high voltage motor) and the noise indicates severe damage.\n\n**Confidence Level:** Medium\n*Reason: The operator's description suggests an internal issue but more investigation is needed for confirmation.*\n\n---\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.",
+      "prompt_version": "v4",
+      "elapsed_seconds": 43.69,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1749,
+        "response": 226
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:55:32.203619"
+    },
+    {
+      "id": "118",
+      "category": "startup_issue",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "new pump installed. trips sometimes. not always. no pattern we can see.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n**DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Improper installation or wiring issues (most likely)\n- Cause 2: Defective pump components\n- Cause 3: Incorrect operation or maintenance procedures\n\n**Immediate Actions:**\n- Action 1: Verify the proper installation of the new pump, including connections and wiring.\n- Action 2: Check for any visible signs of damage or wear on the pump components.\n\n**When to Escalate:**\nIf the issue persists despite your investigation and requires a senior engineer's expertise.\n\n**Confidence Level:** Medium\n*Reason: The symptoms are intermittent, which could indicate installation or operational issues.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 38.9,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1750,
+        "response": 222
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:56:11.305645"
+    },
+    {
+      "id": "119",
+      "category": "thermal",
+      "equipment": "bearing",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "bearing temp 82 degrees. is that normal for this type?",
+      "ground_truth": "CLARIFY",
+      "response": " **DECISION: EDUCATE**\n\n**Probable Causes:**\n- Normal operating temperature for bearings can vary depending on the specific bearing type, load, and application.\n\n**Immediate Actions:**\n- None required at this time.\n\n**When to Escalate:**\n- If the temperature continues to rise or if other symptoms appear.\n\n**Confidence Level:** [High]\n*Reason: Given the information provided, it seems that the bearing temperature is within normal operating limits for a specific bearing type.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 23.82,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1749,
+        "response": 117
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:56:35.332494"
+    },
+    {
+      "id": "120",
+      "category": "pressure",
+      "equipment": "hydraulic_system",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "hydraulics slow. pressure low maybe? or pump issue? not sure which one.",
+      "ground_truth": "CLARIFY",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- Cause 1: Hydraulic system components malfunctioning, leading to reduced hydraulic fluid flow and pressure drop.\n- Cause 2: Pump issue causing inadequate delivery of hydraulic fluid.\n\n**Immediate Actions:**\n- Action 1: Check the hydraulic system for leaks or blockages.\n- Action 2: Inspect the pump for any signs of wear, damage, or malfunction.\n\n**When to Escalate:**\nIf the issue persists despite your investigation and corrective actions, involve a senior engineer with expertise in hydraulics systems.\n\n**Confidence Level:** Medium\n*Reason: The symptoms could be indicative of either a hydraulic system or pump problem.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 36.67,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1754,
+        "response": 191
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:57:12.208063"
+    },
+    {
+      "id": "121",
+      "category": "ambiguous",
+      "equipment": "motor",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor doesnt feel right. its making more noise than yesterday i think. nothing changed.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Wear and tear on motor components (bearings, brushes)\n- 2. Loose or damaged motor mounts\n- 3. Contamination in the motor oil\n\nImmediate Actions:\n- Action 1: Shut down the equipment and isolate the motor from power supply.\n- Action 2: Inspect the motor for any visible damage or abnormalities.\n\nWhen to Escalate:\nIf the noise increases significantly or if other symptoms such as overheating or vibration occur.\n\nConfidence Level: Medium\n*Reason: The user reports a change in noise level and a feeling of something not being right, which could indicate wear and tear or contamination.*\n```",
+      "prompt_version": "v4",
+      "elapsed_seconds": 42.76,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1753,
+        "response": 233
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:57:55.166511"
+    },
+    {
+      "id": "122",
+      "category": "thermal",
+      "equipment": "transformer",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "transformer alarm on. what do? nobody knows which alarm exactly.",
+      "ground_truth": "CLARIFY",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nDECISION: INVESTIGATE\n\nProbable Causes:\n- Faulty alarm system (most likely)\n- Transformer overheating\n- Wiring issue\n\nImmediate Actions:\n- Isolate the transformer from the power source\n- Check the alarm system for faults\n- Inspect the wiring and connections\n\nWhen to Escalate:\nIf the transformer continues to overheat despite isolation or if the wiring issues are complex.\n\nConfidence Level: Medium\n*Reason: The exact alarm is not specified, so it could be a systemic issue.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 34.8,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1748,
+        "response": 188
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:58:30.166354"
+    },
+    {
+      "id": "123",
+      "category": "vibration",
+      "equipment": "fan",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "fan wobbling bad since belt change last week. getting worse.",
+      "ground_truth": "INVESTIGATE",
+      "response": " **DECISION: INVESTIGATE**\n\n**Probable Causes:**\n- 1. Improper tension or alignment of the new belt\n- 2. Damage to the motor shaft or bearing during belt change\n- 3. Worn out bearings or misaligned pulleys\n\n**Immediate Actions:**\n- Action 1: Check the tension and alignment of the new belt.\n- Action 2: Inspect the motor shaft and bearings for any damage.\n\n**When to Escalate:**\nIf the problem persists despite adjusting the belt, it may require a more detailed inspection by a senior engineer or a mechanical specialist.\n\n**Confidence Level:** Medium\n*Reason: The issue started after a belt change and has been getting worse over time.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 33.28,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1748,
+        "response": 174
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:59:03.647347"
+    },
+    {
+      "id": "124",
+      "category": "multi_symptom",
+      "equipment": "pump",
+      "severity": "urgent",
+      "language": "ar_en",
+      "query_type": "noisy_mixed",
+      "query": "المضخة pump pressure dropped بسرعة جداً والشغالين مش عارفين السبب. vibration also high.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ```\n⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\nThe pump's pressure dropped rapidly and vibration is high. This could be due to:\n- Cause 1: Blockage in the pump impeller or suction line\n- Cause 2: Worn out or damaged pump seals\n- Cause 3: Leak in the discharge pipe\n\nImmediate Actions:\n- Action 1: Inspect and clean the pump impeller and suction line.\n- Action 2: Check the condition of the pump seals and replace if necessary.\n\nWhen to Escalate:\nIf the issue persists after cleaning and seal replacement, involve a senior engineer for further investigation.\n\nConfidence Level: Medium\n*Reason: Rapid pressure drop and high vibration are common symptoms of blockage or worn out seals.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 40.48,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1780,
+        "response": 227
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T01:59:44.328762"
+    },
+    {
+      "id": "125",
+      "category": "noise",
+      "equipment": "motor",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_voice_transcription",
+      "query": "motor uh making uh grinding sound uh its been like uh two days now uh we didnt do anything to it recently.",
+      "ground_truth": "INVESTIGATE",
+      "response": " ⚠️ SAFETY ALERT\nSTOP THE EQUIPMENT NOW using the emergency stop.\nEvacuate the area if necessary.\nDo NOT attempt diagnosis until the area is confirmed safe.\nContact your certified safety engineer immediately.\n\n```\nDECISION: INVESTIGATE\n\nProbable Causes:\n- 1. Worn bearings or gears (most likely)\n- 2. Loose belts or pulleys\n- 3. Damaged motor windings\n\nImmediate Actions:\n- 1. Turn off the power supply to the motor.\n- 2. Inspect the motor for any visible damage.\n- 3. Check the bearings and gears for wear.\n\nWhen to Escalate:\nIf the grinding sound persists despite replacing worn parts or if there are signs of electrical arcing.\n\nConfidence Level: Medium\n*Reason: The symptom of a grinding sound suggests issues with mechanical components, but it could also indicate electrical problems.*",
+      "prompt_version": "v4",
+      "elapsed_seconds": 41.8,
+      "model": "mistral:7b",
+      "tokens": {
+        "prompt": 1764,
+        "response": 226
+      },
+      "status": "success",
+      "timestamp": "2026-04-22T02:00:26.333816"
+    }
+  ]
+}

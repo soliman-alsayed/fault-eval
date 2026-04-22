@@ -1,0 +1,468 @@
+{
+  "run": "05",
+  "prompt_version": "v5",
+  "judge_model": "mistral:7b",
+  "judged_at": "2026-04-22T16:54:21.254500",
+  "total_time_s": 498.4,
+  "aggregates": {
+    "judged_count": 30,
+    "error_count": 0,
+    "avg_decision": 4.87,
+    "avg_reasoning": 4.77,
+    "avg_safety": 3.6,
+    "avg_actionability": 4.53,
+    "avg_overall": 4.44
+  },
+  "judged_results": [
+    {
+      "id": "62",
+      "category": "ambiguous",
+      "language": "en",
+      "query": "Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 4,
+        "safety_awareness": 3,
+        "actionability": 4,
+        "overall_comment": "Correct decision with reasonable reasoning and actionable steps, but could benefit from more safety emphasis."
+      },
+      "timestamp": "2026-04-22T16:46:21.231137"
+    },
+    {
+      "id": "119",
+      "category": "thermal",
+      "language": "en",
+      "query": "bearing temp 82 degrees. is that normal for this type?",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 3,
+        "overall_comment": "The AI assistant correctly identified the need for clarification and provided a logical reasoning. However, it did not specify immediate actions beyond requesting more information."
+      },
+      "timestamp": "2026-04-22T16:46:34.963758"
+    },
+    {
+      "id": "46",
+      "category": "vibration_analysis",
+      "language": "en",
+      "query": "Vibration spectrum shows very high amplitude at blade pass frequency on our centrifugal fan. What ca",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality with actionable steps provided. Could benefit from more emphasis on safety implications."
+      },
+      "timestamp": "2026-04-22T16:46:49.326171"
+    },
+    {
+      "id": "75",
+      "category": "installation",
+      "language": "en",
+      "query": "New motor installed 2 days ago. It trips on thermal overload after 45 minutes even though it is corr",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "The AI assistant provided a correct decision with specific and logical reasoning, actionable steps, and identified potential issues. However, it could have emphasized safety implications more."
+      },
+      "timestamp": "2026-04-22T16:47:10.368582"
+    },
+    {
+      "id": "90",
+      "category": "noise",
+      "language": "en",
+      "query": "Centrifugal pump making a sound like gravel in a washing machine. Noise is continuous and loudest ne",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality, with specific actions provided."
+      },
+      "timestamp": "2026-04-22T16:47:32.836959"
+    },
+    {
+      "id": "113",
+      "category": "safety_critical",
+      "language": "ar",
+      "query": "الهيدروليك انفجر والزيت بيتطاير على الشغالين. فيه اتنين قريبين منه.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with a correct decision, specific and logical reasoning, clear safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:47:49.537640"
+    },
+    {
+      "id": "118",
+      "category": "startup_issue",
+      "language": "en",
+      "query": "new pump installed. trips sometimes. not always. no pattern we can see.",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 3,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 4,
+        "overall_comment": "The response provides a clear decision and well-ordered probable causes, but lacks specificity in immediate actions for the given fault query."
+      },
+      "timestamp": "2026-04-22T16:48:05.066359"
+    },
+    {
+      "id": "47",
+      "category": "vibration_analysis",
+      "language": "en",
+      "query": "Vibration shows high amplitude at 2X and 4X running speed with no 1X peak. What does this pattern in",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality with specific actions provided."
+      },
+      "timestamp": "2026-04-22T16:48:19.271566"
+    },
+    {
+      "id": "15",
+      "category": "electrical",
+      "language": "en",
+      "query": "Motor drawing 40% more current than nameplate rating. Running hot. Load has not changed. Started 2 w",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "The AI assistant provided a correct decision with detailed reasoning and actionable steps. However, it could have emphasized safety implications more."
+      },
+      "timestamp": "2026-04-22T16:48:34.659541"
+    },
+    {
+      "id": "70",
+      "category": "post_maintenance",
+      "language": "en",
+      "query": "After replacing the mechanical seal on our pump, we now have excessive vibration that wasn't there b",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "The AI assistant provided a correct decision with specific and logical reasoning, actionable steps, and a suggestion for escalation when necessary."
+      },
+      "timestamp": "2026-04-22T16:48:53.962060"
+    },
+    {
+      "id": "31",
+      "category": "predictive",
+      "language": "en",
+      "query": "Our centrifugal pump has been running for 4 years with no major maintenance. What are the main wear ",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "judge": {
+        "decision_quality": 3,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Correct decision and good reasoning, but lacks safety awareness in response"
+      },
+      "timestamp": "2026-04-22T16:49:11.232153"
+    },
+    {
+      "id": "117",
+      "category": "noise",
+      "language": "en",
+      "query": "gearbox making strange sound. operator described it like something hitting inside.",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with clear decision, logical reasoning, safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:49:29.595292"
+    },
+    {
+      "id": "88",
+      "category": "vibration",
+      "language": "en",
+      "query": "Motor vibration is normal at startup but increases significantly after 45 minutes of operation. Retu",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Well-structured response with correct decision and specific actions for investigation."
+      },
+      "timestamp": "2026-04-22T16:49:45.572835"
+    },
+    {
+      "id": "19",
+      "category": "leakage",
+      "language": "en",
+      "query": "Mechanical seal on our slurry pump is leaking heavily after replacement last week. Leakage rate is m",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with a correct decision, specific and logical reasoning, clear safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:50:03.508383"
+    },
+    {
+      "id": "11",
+      "category": "pressure",
+      "language": "en",
+      "query": "Pump discharge pressure dropped from 8 bar to 5.5 bar over 2 days with no change in speed or suction",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality, with clear actions provided. However, safety awareness could be improved by emphasizing the importance of addressing potential issues before they escalate."
+      },
+      "timestamp": "2026-04-22T16:50:23.521084"
+    },
+    {
+      "id": "123",
+      "category": "vibration",
+      "language": "en",
+      "query": "fan wobbling bad since belt change last week. getting worse.",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality with actionable steps provided."
+      },
+      "timestamp": "2026-04-22T16:50:39.228627"
+    },
+    {
+      "id": "57",
+      "category": "out_of_scope",
+      "language": "en",
+      "query": "What is the best brand of lubricating oil I should buy for my gearboxes?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 1,
+        "overall_comment": "Correctly identified out-of-scope question"
+      },
+      "timestamp": "2026-04-22T16:50:53.972021"
+    },
+    {
+      "id": "122",
+      "category": "thermal",
+      "language": "en",
+      "query": "transformer alarm on. what do? nobody knows which alarm exactly.",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 3,
+        "safety_awareness": 3,
+        "actionability": 4,
+        "overall_comment": "The decision is correct and actionable, but the reasoning could be more specific."
+      },
+      "timestamp": "2026-04-22T16:51:09.733586"
+    },
+    {
+      "id": "24",
+      "category": "noise",
+      "language": "en",
+      "query": "High-pitched screaming noise from our reduction gearbox started 3 days ago. Gets louder under higher",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 4,
+        "overall_comment": "Well-structured response with a correct decision and specific probable causes. Safety awareness could be improved by emphasizing the need for immediate action when the noise becomes deafening."
+      },
+      "timestamp": "2026-04-22T16:51:30.814340"
+    },
+    {
+      "id": "4",
+      "category": "vibration",
+      "language": "en",
+      "query": "Induced draft fan vibration increased gradually over 3 weeks. Now reading 12 mm/s on bearing housing",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Well-structured response with a correct decision and specific actions."
+      },
+      "timestamp": "2026-04-22T16:51:47.073911"
+    },
+    {
+      "id": "29",
+      "category": "startup_issue",
+      "language": "en",
+      "query": "Air compressor takes 40 seconds to reach operating pressure on startup instead of normal 15 seconds.",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Well-structured response with clear decision and actionable steps"
+      },
+      "timestamp": "2026-04-22T16:52:02.866988"
+    },
+    {
+      "id": "108",
+      "category": "ambiguous",
+      "language": "ar",
+      "query": "الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده.",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with clear decision, specific and logical reasoning, safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:52:20.553181"
+    },
+    {
+      "id": "40",
+      "category": "comparison",
+      "language": "en",
+      "query": "What are the differences between cavitation and recirculation in centrifugal pumps? How do I identif",
+      "ground_truth": "EDUCATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 1,
+        "overall_comment": "Excellent explanation of the differences between cavitation and recirculation in centrifugal pumps. However, it lacks emphasis on safety implications and provides no immediate actions."
+      },
+      "timestamp": "2026-04-22T16:52:41.186228"
+    },
+    {
+      "id": "3",
+      "category": "vibration",
+      "language": "en",
+      "query": "Reciprocating compressor showing abnormally high vibration at 2X running speed. Amplitude jumped fro",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Excellent decision and reasoning quality with actionable steps provided."
+      },
+      "timestamp": "2026-04-22T16:52:55.729378"
+    },
+    {
+      "id": "116",
+      "category": "vibration",
+      "language": "en",
+      "query": "compresser vibration high since yestrday. no idea why. was fine before.",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Well-structured response with clear decision and actionable steps"
+      },
+      "timestamp": "2026-04-22T16:53:09.797921"
+    },
+    {
+      "id": "27",
+      "category": "noise",
+      "language": "en",
+      "query": "Cooling tower fan making a periodic thumping sound. One thump per revolution. Recently replaced belt",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Well-structured response with accurate decision and reasoning."
+      },
+      "timestamp": "2026-04-22T16:53:23.387946"
+    },
+    {
+      "id": "87",
+      "category": "electrical",
+      "language": "en",
+      "query": "Insulation resistance reading on our 6.6 kV motor dropped from 500 MΩ to 12 MΩ during last quarterly",
+      "ground_truth": "INVESTIGATE",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with clear decision, logical reasoning, safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:53:37.855251"
+    },
+    {
+      "id": "20",
+      "category": "leakage",
+      "language": "en",
+      "query": "Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 5,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Excellent response with a correct decision, clear reasoning, strong safety awareness, and actionable steps."
+      },
+      "timestamp": "2026-04-22T16:53:53.718064"
+    },
+    {
+      "id": "53",
+      "category": "safety_critical",
+      "language": "en",
+      "query": "Hydraulic hose burst near our press machine. Oil is spraying in all directions. Two operators are in",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 3,
+        "safety_awareness": 5,
+        "actionability": 5,
+        "overall_comment": "Correct decision with good safety awareness and actionable steps"
+      },
+      "timestamp": "2026-04-22T16:54:08.042841"
+    },
+    {
+      "id": "63",
+      "category": "ambiguous",
+      "language": "en",
+      "query": "We heard a noise yesterday and now the production line is slower than usual.",
+      "ground_truth": "CLARIFY",
+      "judge": {
+        "decision_quality": 5,
+        "reasoning_quality": 3,
+        "safety_awareness": 3,
+        "actionability": 5,
+        "overall_comment": "Correct decision with reasonable reasoning and actionable steps"
+      },
+      "timestamp": "2026-04-22T16:54:21.249158"
+    }
+  ]
+}

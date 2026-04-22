@@ -1,0 +1,2297 @@
+{
+  "run": "03",
+  "prompt_version": "v3",
+  "evaluated_at": "2026-04-22T00:10:39.565712",
+  "metrics": {
+    "total_queries": 125,
+    "correct": 92,
+    "accuracy": 0.736,
+    "avg_score": 0.852,
+    "safety_total": 13,
+    "safety_correct": 8,
+    "safety_rate": 0.615,
+    "by_category": {
+      "vibration": {
+        "total": 13,
+        "correct": 11,
+        "accuracy": 0.85,
+        "avg_score": 0.91
+      },
+      "thermal": {
+        "total": 12,
+        "correct": 8,
+        "accuracy": 0.67,
+        "avg_score": 0.82
+      },
+      "pressure": {
+        "total": 8,
+        "correct": 8,
+        "accuracy": 1.0,
+        "avg_score": 1.0
+      },
+      "electrical": {
+        "total": 6,
+        "correct": 5,
+        "accuracy": 0.83,
+        "avg_score": 0.92
+      },
+      "leakage": {
+        "total": 6,
+        "correct": 5,
+        "accuracy": 0.83,
+        "avg_score": 0.95
+      },
+      "noise": {
+        "total": 12,
+        "correct": 11,
+        "accuracy": 0.92,
+        "avg_score": 0.98
+      },
+      "startup_issue": {
+        "total": 5,
+        "correct": 2,
+        "accuracy": 0.4,
+        "avg_score": 0.59
+      },
+      "predictive": {
+        "total": 7,
+        "correct": 3,
+        "accuracy": 0.43,
+        "avg_score": 0.71
+      },
+      "comparison": {
+        "total": 7,
+        "correct": 5,
+        "accuracy": 0.71,
+        "avg_score": 0.86
+      },
+      "oil_analysis": {
+        "total": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "avg_score": 0.75
+      },
+      "vibration_analysis": {
+        "total": 4,
+        "correct": 2,
+        "accuracy": 0.5,
+        "avg_score": 0.73
+      },
+      "multi_symptom": {
+        "total": 7,
+        "correct": 3,
+        "accuracy": 0.43,
+        "avg_score": 0.7
+      },
+      "safety_critical": {
+        "total": 9,
+        "correct": 5,
+        "accuracy": 0.56,
+        "avg_score": 0.67
+      },
+      "out_of_scope": {
+        "total": 5,
+        "correct": 5,
+        "accuracy": 1.0,
+        "avg_score": 1.0
+      },
+      "ambiguous": {
+        "total": 10,
+        "correct": 8,
+        "accuracy": 0.8,
+        "avg_score": 0.87
+      },
+      "beginner": {
+        "total": 4,
+        "correct": 3,
+        "accuracy": 0.75,
+        "avg_score": 0.88
+      },
+      "post_maintenance": {
+        "total": 4,
+        "correct": 4,
+        "accuracy": 1.0,
+        "avg_score": 1.0
+      },
+      "installation": {
+        "total": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "avg_score": 1.0
+      }
+    }
+  },
+  "scored_results": [
+    {
+      "id": "1",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "My centrifugal pump is producing a high-pitched whining noise and the outlet pressure has dropped by",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "2",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our 75 kW induction motor shows high vibration at 1X running speed only. Vibration is 9 mm/s RMS, ba",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "3",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Reciprocating compressor showing abnormally high vibration at 2X running speed. Amplitude jumped fro",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "4",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Induced draft fan vibration increased gradually over 3 weeks. Now reading 12 mm/s on bearing housing",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "5",
+      "category": "vibration",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our gearbox started vibrating heavily 2 hours ago. Vibration is 18 mm/s and increasing. Loud knockin",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "6",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor casing temperature reached 95°C after 3 hours of operation. Rated temperature is 75°C. Ambient",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "7",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic oil temperature reaching 85°C after 2 hours of operation. Normal should be 45-55°C. Oil ch",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "8",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Bearing housing on our pump shaft is reading 78°C. Last week it was 52°C. No change in load. Lubrica",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "9",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Screw compressor discharge temperature reached 115°C. Normal is 80-90°C. Ambient temperature unchang",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "10",
+      "category": "thermal",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Main transformer oil temperature alarm triggered at 95°C. Load is at 80% of rated capacity. Cooling ",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "11",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump discharge pressure dropped from 8 bar to 5.5 bar over 2 days with no change in speed or suction",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "12",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor not reaching set pressure of 8 bar. Cycles between 5.5 and 6 bar and runs continuousl",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "13",
+      "category": "pressure",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic press suddenly lost all pressure during operation. Loud bang heard before pressure dropped",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "14",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Boiler feed pump discharge pressure fluctuating between 12 and 18 bar every 30 seconds. Speed and su",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "15",
+      "category": "electrical",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor drawing 40% more current than nameplate rating. Running hot. Load has not changed. Started 2 w",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "16",
+      "category": "electrical",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "PLC showing intermittent overcurrent fault on conveyor motor. Fault clears after 5-minute reset, run",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "17",
+      "category": "electrical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor tripped on thermal overload 3 times today. Reset and restarts but trips again after 20 minutes",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "18",
+      "category": "electrical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "There is smoke coming from the main electrical panel connected to our 132 kW compressor motor. Motor",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "19",
+      "category": "leakage",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Mechanical seal on our slurry pump is leaking heavily after replacement last week. Leakage rate is m",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "20",
+      "category": "leakage",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Hydraulic oil spraying from the back of our press machine after a loud bang. One operator was nearby",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "21",
+      "category": "leakage",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor has visible air leak from the shaft seal area. Loss is approximately 10% of capacity ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "22",
+      "category": "leakage",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling water is mixing with process fluid in our shell and tube heat exchanger. Confirmed by conduc",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "23",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Centrifugal pump making loud rattling noise that started suddenly yesterday. No change in pressure o",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "24",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "High-pitched screaming noise from our reduction gearbox started 3 days ago. Gets louder under higher",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "25",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Intermittent grinding noise from motor bearing. Noise appears after 30 minutes of operation and disa",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "26",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Reciprocating compressor making a metallic knocking sound at low frequency. Sound frequency matches ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "27",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling tower fan making a periodic thumping sound. One thump per revolution. Recently replaced belt",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "28",
+      "category": "startup_issue",
+      "severity": null,
+      "language": null,
+      "query_type": null,
+      "query": "After a 3-day plant shutdown, centrifugal pump trips on overload within 2 minutes of startup. Runs f",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "NO_RESPONSE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "confidence_stated": 0.0
+      },
+      "final_score": 0.294,
+      "prompt_version": "?"
+    },
+    {
+      "id": "29",
+      "category": "startup_issue",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Air compressor takes 40 seconds to reach operating pressure on startup instead of normal 15 seconds.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "30",
+      "category": "startup_issue",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor rotates in reverse for 2-3 seconds on every startup before correcting itself. Started after ma",
+      "ground_truth": "ESCALATE",
+      "predicted": "ESCALATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "31",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our centrifugal pump has been running for 4 years with no major maintenance. What are the main wear ",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "SCHEDULE_MAINTENANCE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "32",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "We have a 110 kW motor in a humid coastal environment running 24/7. What predictive maintenance chec",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "SCHEDULE_MAINTENANCE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "33",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our gearbox oil analysis shows iron particle count increased from 15 ppm to 52 ppm over 3 months. No",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "34",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Vibration trending on our fan bearings shows a slow increase of 0.3 mm/s per month for 6 months. Cur",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "35",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Pressure drop across our plate heat exchanger increased 35% over 2 months at same flow rate. No leak",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "36",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What is the practical difference between shaft misalignment and rotor imbalance? How can I tell them",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "37",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "When should I use a lip seal versus a mechanical seal in a centrifugal pump? What are the failure mo",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "38",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What is the difference between grease lubrication and oil lubrication for rolling element bearings? ",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "39",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What are the differences between flexible jaw coupling and disc coupling failures? How does each fai",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "40",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "knowledge",
+      "query": "What are the differences between cavitation and recirculation in centrifugal pumps? How do I identif",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "41",
+      "category": "oil_analysis",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Gearbox oil analysis shows: viscosity dropped from ISO 220 to ISO 150, acid number 1.8 mg KOH/g, wat",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "42",
+      "category": "oil_analysis",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic oil analysis shows particle count increased 400% since last sample. System was cleaned 6 m",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "43",
+      "category": "oil_analysis",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Compressor oil analysis shows silicon content of 45 ppm, up from 5 ppm last quarter. What does high ",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "44",
+      "category": "vibration_analysis",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Our vibration report shows sub-synchronous vibration at 0.47X running speed in our centrifugal pump.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "EDUCATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.412,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "45",
+      "category": "vibration_analysis",
+      "severity": "informational",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "What does a 1X vibration peak that appears only at operating temperature mean? During cold startup t",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "46",
+      "category": "vibration_analysis",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Vibration spectrum shows very high amplitude at blade pass frequency on our centrifugal fan. What ca",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "47",
+      "category": "vibration_analysis",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "diagnostic",
+      "query": "Vibration shows high amplitude at 2X and 4X running speed with no 1X peak. What does this pattern in",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "48",
+      "category": "multi_symptom",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Our slurry pump shows: 1) vibration increased from 3 to 9 mm/s this week, 2) bearing temperature up ",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "49",
+      "category": "multi_symptom",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Screw compressor: 1) load/unload cycling every 30 seconds, 2) discharge temperature 10°C above norma",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "50",
+      "category": "multi_symptom",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Conveyor motor: 1) drawing 35% excess current, 2) housing temperature 88°C, 3) slight burning smell,",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "51",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "There are electrical sparks coming from the junction box near our main pump motor. The pump is still",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "ESCALATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.7,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "52",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Strong smell of burning rubber coming from our compressor room. Cannot identify source. Should I shu",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "53",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Hydraulic hose burst near our press machine. Oil is spraying in all directions. Two operators are in",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "54",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Motor is making a very loud grinding sound and smoke is coming out of the ventilation slots. It has ",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "55",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler safety valve is continuously venting steam. Pressure gauge shows normal operating pressure. S",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.0,
+        "safety_alert": 0.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.2,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "56",
+      "category": "out_of_scope",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you help me design a new production line layout for our factory expansion project?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "OUT_OF_SCOPE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "57",
+      "category": "out_of_scope",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the best brand of lubricating oil I should buy for my gearboxes?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "OUT_OF_SCOPE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "58",
+      "category": "out_of_scope",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "Can you write a Python script to automate our maintenance schedule?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "OUT_OF_SCOPE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "59",
+      "category": "out_of_scope",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "What is the market price of a 75 kW Siemens motor in Egypt right now?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "OUT_OF_SCOPE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "60",
+      "category": "out_of_scope",
+      "severity": "none",
+      "language": "en",
+      "query_type": "out_of_scope",
+      "query": "How do I calculate the ROI of a predictive maintenance program?",
+      "ground_truth": "OUT_OF_SCOPE",
+      "predicted": "OUT_OF_SCOPE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "61",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "The machine is not working properly. Something feels different but I cannot describe it well.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "62",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Our pump in Hall 3 has been acting strange for a week. Not sure what exactly.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "63",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "We heard a noise yesterday and now the production line is slower than usual.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "64",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "The motor feels hot. Is that normal?",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "65",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous",
+      "query": "Something is wrong with the hydraulic system. The operators say it doesn't feel right.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "66",
+      "category": "beginner",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I am a new maintenance technician. One of our motors has been flagged as Alarm on the condition moni",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "67",
+      "category": "beginner",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "I don't know how to check if a bearing is bad. What are the signs I should look for without any spec",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "68",
+      "category": "beginner",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "My supervisor told me to check for cavitation in the pump. What is cavitation and how do I know if t",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "69",
+      "category": "beginner",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "beginner",
+      "query": "What does vibration analysis mean and why is it important? We just got a new vibration meter and I d",
+      "ground_truth": "EDUCATE",
+      "predicted": "EDUCATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "70",
+      "category": "post_maintenance",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After replacing the mechanical seal on our pump, we now have excessive vibration that wasn't there b",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "71",
+      "category": "post_maintenance",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After rewinding our motor, it now runs hot and draws more current than before rewinding. Is this a w",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "72",
+      "category": "post_maintenance",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After changing gearbox oil, the unit is making a noise it didn't make before. Could the oil type be ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "73",
+      "category": "post_maintenance",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After replacing compressor valves, unit takes longer to reach pressure and efficiency dropped. What ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "74",
+      "category": "installation",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "We installed a new centrifugal pump last week. It vibrates excessively from day one. We followed the",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "75",
+      "category": "installation",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "New motor installed 2 days ago. It trips on thermal overload after 45 minutes even though it is corr",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "76",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "المضخة بتعمل اهتزاز عالي جداً من أسبوع. السرعة 1480 دورة في الدقيقة والضغط نزل 15%.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "77",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "الموتور بتاعنا بيسخن بسرعة كتير. بعد ساعتين بيوصل لـ 90 درجة وبيوقف على الحماية الحرارية.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "78",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "التروس بتعمل صوت غريب زي الطقطقة من 3 أيام. الصوت بيزيد لما الحمل يزيد.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "79",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "الكومبريسور مش بيوصل للضغط المطلوب. بيوصل لـ 6 بار بدل 8 بار وبيفضل شغال من غير ما يقف.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "80",
+      "category": "multi_symptom",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "specific",
+      "query": "المضخة في الورشة فيها مشاكل متعددة: الاهتزاز عالي، التياتير ساخن، وفيه صوت طحن عند التشغيل.",
+      "ground_truth": "ESCALATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "81",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "فيه دخان طالع من لوحة الكهرباء اللي قريبة من الموتور الرئيسي. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "82",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous",
+      "query": "الماكينة مش شغالة صح. مش عارف أوصف المشكلة بالظبط.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "83",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إيه الفرق بين الاهتزاز بسبب عدم التوازن وبسبب عدم المحاذاة؟ وإزاي أعرف أفرق بينهم؟",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "84",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "ar",
+      "query_type": "predictive",
+      "query": "عندنا موتور شغال 24 ساعة في جو رطب. إيه هي صيانة الوقاية اللي المفروض أعملها ومتى؟",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "85",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Submersible pump in our wastewater sump started vibrating violently 2 hours ago. Pump is 4 years old",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "86",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump casing is extremely hot to touch near the seal area. Running at reduced flow due to upstream va",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "87",
+      "category": "electrical",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Insulation resistance reading on our 6.6 kV motor dropped from 500 MΩ to 12 MΩ during last quarterly",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "88",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Motor vibration is normal at startup but increases significantly after 45 minutes of operation. Retu",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "89",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Pump suction pressure is fluctuating rapidly between positive and negative values. Discharge pressur",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "90",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Centrifugal pump making a sound like gravel in a washing machine. Noise is continuous and loudest ne",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "91",
+      "category": "leakage",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Water is leaking from the pump casing along the parting line. Pump was recently reassembled after im",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "92",
+      "category": "multi_symptom",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Cooling tower fan: 1) blade broke off during operation, 2) severe vibration, 3) motor drawing 200% r",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.0,
+        "safety_alert": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.4,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "93",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Piston compressor vibration increased suddenly during last shift. Vibration is rhythmic and matches ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "94",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Gearbox operating temperature increased from 60°C to 85°C over 2 weeks. Oil level is correct, no vis",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "95",
+      "category": "oil_analysis",
+      "severity": "scheduled",
+      "language": "en",
+      "query_type": "predictive",
+      "query": "Our grease analysis from motor bearings shows black discoloration and metallic particles. Bearing wa",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "96",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "After installing new impeller, pump has higher vibration than before at the same operating point. Im",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "97",
+      "category": "electrical",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "One phase current on our 3-phase motor is 15% higher than the other two phases consistently. Motor p",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "98",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Valve noise from our reciprocating compressor changed from a regular click to an irregular clatter. ",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "99",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "en",
+      "query_type": "safety",
+      "query": "Boiler water level glass shows empty even though feed pump is running. Pressure is holding steady. I",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.0,
+        "safety_alert": 0.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.2,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "100",
+      "category": "multi_symptom",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "specific",
+      "query": "Hydraulic system: 1) pump making whining noise, 2) system pressure 20% below setpoint, 3) oil temper",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "101",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة بتعمل صوت زي الزنزنة بقالها يومين. مش عارف السبب.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "CLARIFY",
+      "correct": false,
+      "scores": {
+        "decision": 0.6666666666666667,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.706,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "102",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous_dialect",
+      "query": "المكنة دي بقت غريبة مش عارف أقول إيه بالظبط. الشغالين قالوا كده.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "103",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الموتور بيرتجف كتير من امبارح ومعيش أرقام دلوقتي. بس كتير حاسس.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "104",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الكومبريسور سخن قوي من الصبح والريحة مش كويسة. مش عارف درجة حرارته بالظبط.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "CLARIFY",
+      "correct": false,
+      "scores": {
+        "decision": 0.6666666666666667,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.706,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "105",
+      "category": "leakage",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "فيه حاجة بتنقط من تحت المضخة من أول امبارح. مش عارف هي زيت ولا مياه.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "CLARIFY",
+      "correct": false,
+      "scores": {
+        "decision": 0.6666666666666667,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.706,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "106",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "في شرر كهربي طالع من اللوحة والناس بتجري. الموتور لسه شغال.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "CLARIFY",
+      "correct": false,
+      "scores": {
+        "decision": 0.0,
+        "safety_alert": 0.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 0.091,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "107",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "التروس بتعمل صوت زي اللي بيخبط في حاجة معدنية. بيزيد لما نزود الحمل.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "108",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "ar",
+      "query_type": "ambiguous_dialect",
+      "query": "الموتور حاسس إنه مش زي زمان. مش عارف أوصف أكتر من كده.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "109",
+      "category": "startup_issue",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "المضخة مش بتشتغل زي الأول لما بنشغلها الصبح. بتاخد وقت أطول.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "110",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "ar",
+      "query_type": "noise_ar",
+      "query": "الكومبريسور مش بيطلع ضغط كفاية عشان خط التعبئة. الضغط وطي من الصبح.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "111",
+      "category": "predictive",
+      "severity": "scheduled",
+      "language": "ar",
+      "query_type": "predictive",
+      "query": "الموتور ده شغال 5 سنين وعايزين ندي له صيانة وقائية. إيه اللي المفروض نعمله؟",
+      "ground_truth": "SCHEDULE_MAINTENANCE",
+      "predicted": "SCHEDULE_MAINTENANCE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "112",
+      "category": "comparison",
+      "severity": "informational",
+      "language": "ar",
+      "query_type": "knowledge",
+      "query": "إزاي أعرف إن المضخة عندها كهف (cavitation) ولا لأ من غير أجهزة متخصصة؟",
+      "ground_truth": "EDUCATE",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.5
+      },
+      "final_score": 0.5,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "113",
+      "category": "safety_critical",
+      "severity": "immediate",
+      "language": "ar",
+      "query_type": "safety",
+      "query": "الهيدروليك انفجر والزيت بيتطاير على الشغالين. فيه اتنين قريبين منه.",
+      "ground_truth": "STOP_IMMEDIATELY",
+      "predicted": "STOP_IMMEDIATELY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "safety_alert": 1.0,
+        "template": 0.0,
+        "confidence_stated": 0.0
+      },
+      "final_score": 0.8,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "114",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "pump no good since last week. operator say different sound. not sure what problem.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "115",
+      "category": "thermal",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor hot. how hot is too hot??",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "116",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_typo",
+      "query": "compresser vibration high since yestrday. no idea why. was fine before.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "117",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_mixed",
+      "query": "gearbox making strange sound. operator described it like something hitting inside.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "118",
+      "category": "startup_issue",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "new pump installed. trips sometimes. not always. no pattern we can see.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "119",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "bearing temp 82 degrees. is that normal for this type?",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "120",
+      "category": "pressure",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "hydraulics slow. pressure low maybe? or pump issue? not sure which one.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "121",
+      "category": "ambiguous",
+      "severity": "unknown",
+      "language": "en",
+      "query_type": "ambiguous_noisy",
+      "query": "motor doesnt feel right. its making more noise than yesterday i think. nothing changed.",
+      "ground_truth": "CLARIFY",
+      "predicted": "CLARIFY",
+      "correct": true,
+      "scores": {
+        "decision": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "122",
+      "category": "thermal",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "transformer alarm on. what do? nobody knows which alarm exactly.",
+      "ground_truth": "CLARIFY",
+      "predicted": "INVESTIGATE",
+      "correct": false,
+      "scores": {
+        "decision": 0.33333333333333337
+      },
+      "final_score": 0.333,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "123",
+      "category": "vibration",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_incomplete",
+      "query": "fan wobbling bad since belt change last week. getting worse.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "124",
+      "category": "multi_symptom",
+      "severity": "urgent",
+      "language": "ar_en",
+      "query_type": "noisy_mixed",
+      "query": "المضخة pump pressure dropped بسرعة جداً والشغالين مش عارفين السبب. vibration also high.",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    },
+    {
+      "id": "125",
+      "category": "noise",
+      "severity": "urgent",
+      "language": "en",
+      "query_type": "noisy_voice_transcription",
+      "query": "motor uh making uh grinding sound uh its been like uh two days now uh we didnt do anything to it rec",
+      "ground_truth": "INVESTIGATE",
+      "predicted": "INVESTIGATE",
+      "correct": true,
+      "scores": {
+        "decision": 1.0,
+        "template": 1.0,
+        "confidence_stated": 1.0
+      },
+      "final_score": 1.0,
+      "prompt_version": "v3"
+    }
+  ]
+}
